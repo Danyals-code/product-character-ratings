@@ -5,6 +5,7 @@ title: "Product Character Ratings"
 abstract: "Character ratings of 1,450 consumer products in 29 types by three industrial designers on 22 attributes."
 version: "1.0.0"
 date-released: "2026-12-30"
+doi: "10.5281/zenodo.25776769"
 license: CC-BY-4.0
 repository-code: "https://github.com/Danyals-code/product-character-ratings"
 keywords: ["product design", "product character", "design semantics", "Kansei engineering", "human ratings"]

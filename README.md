@@ -1,5 +1,7 @@
 # Product Character Ratings
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25776769.svg)](https://doi.org/10.5281/zenodo.25776769)
+
 Ratings of perceived product character for **1,450 consumer products** in **29 product types**. Three industrial designers (R1, R2, R3) each rated every product by selecting from **22 character attributes**, such as *friendly*, *premium*, or *dated*.
 
 These are the character ratings analyzed in:
@@ -60,7 +62,7 @@ Please cite both the dataset and the paper.
 
 **Dataset**
 
-> D. Sarfraz, S. Lee, U. V. U. Ismatullaev, J. Kim, A. Alimova, R. M. Karim, and K. Kim, "Product Character Ratings," version 1.0.0, 2026. [Dataset]. Available: https://github.com/Danyals-code/product-character-ratings
+> D. Sarfraz, S. Lee, U. V. U. Ismatullaev, J. Kim, A. Alimova, R. M. Karim, and K. Kim, "Product Character Ratings," version 1.0.0, Zenodo, 2026. [Dataset]. doi: [10.5281/zenodo.25776769](https://doi.org/10.5281/zenodo.25776769)
 
 ```bibtex
 @misc{sarfraz2026ratings,
@@ -68,7 +70,9 @@ Please cite both the dataset and the paper.
   title        = {Product Character Ratings},
   year         = {2026},
   version      = {1.0.0},
-  howpublished = {\url{https://github.com/Danyals-code/product-character-ratings}},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25776769},
+  url          = {https://doi.org/10.5281/zenodo.25776769},
   note         = {Dataset}
 }
 ```
