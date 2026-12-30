@@ -1,0 +1,1451 @@
+product_id,product_type,product_name,release_year
+AA_01,Mouse,Logitech MX Master 3S,2024
+AA_02,Mouse,Logitech MX Master 4,2024
+AA_03,Mouse,Logitech G Pro 2 Lightspeed,2024
+AA_04,Mouse,Razer Viper V3 Pro,2024
+AA_05,Mouse,Corsair M75 Wireless,2024
+AA_06,Mouse,Keychron M3 Wireless Mouse,2024
+AA_07,Mouse,Keychron M6 Wireless Mouse,2024
+AA_08,Mouse,Logitech MX Anywhere 3S,2023
+AA_09,Mouse,Logitech Pebble Mouse 2 M350s,2023
+AA_10,Mouse,Logitech G Pro X Superlight 2,2023
+AA_11,Mouse,Razer DeathAdder V3 Pro,2023
+AA_12,Mouse,Razer Basilisk V3 Pro,2023
+AA_13,Mouse,Razer Orochi V2,2023
+AA_14,Mouse,SteelSeries Aerox 5 Wireless,2023
+AA_15,Mouse,SteelSeries Aerox 3 Wireless,2023
+AA_16,Mouse,Corsair Dark Core RGB Pro SE,2023
+AA_17,Mouse,Microsoft Surface Precision Mouse,2023
+AA_18,Mouse,Microsoft Bluetooth Ergonomic Mouse,2023
+AA_19,Mouse,ASUS ROG Harpe Ace Aim Lab Edition,2023
+AA_20,Mouse,ASUS ROG Chakram X Origin,2023
+AA_21,Mouse,HP 930 Creator Wireless Mouse,2023
+AA_22,Mouse,Dell Premier Rechargeable Mouse MS7421W,2023
+AA_23,Mouse,Xtrfy M8 Wireless,2023
+AA_24,Mouse,Glorious Model O 2 Wireless,2023
+AA_25,Mouse,Apple Magic Mouse 2,2022
+AA_26,Mouse,Logitech MX Vertical,2018
+AA_27,Mouse,Logitech MX Master,2015
+AA_28,Mouse,Logitech G502 Proteus Core,2014
+AA_29,Mouse,SteelSeries Sensei,2011
+AA_30,Mouse,Razer Naga,2010
+AA_31,Mouse,Mad Catz R.A.T. 7,2010
+AA_32,Mouse,Microsoft Arc Touch Mouse,2010
+AA_33,Mouse,Apple Magic Mouse,2009
+AA_34,Mouse,Microsoft Arc Mouse,2008
+AA_35,Mouse,Razer DeathAdder,2006
+AA_36,Mouse,Logitech MX Revolution,2006
+AA_37,Mouse,Apple Mighty Mouse,2005
+AA_38,Mouse,Logitech G5,2005
+AA_39,Mouse,Logitech MX1000 Laser,2004
+AA_40,Mouse,Logitech MX500,2002
+AA_41,Mouse,Apple Pro Mouse,2000
+AA_42,Mouse,Microsoft IntelliMouse Explorer,1999
+AA_43,Mouse,Razer Boomslang,2000
+AA_44,Mouse,Apple USB Mouse (Hockey Puck),1998
+AA_45,Mouse,Microsoft IntelliMouse,1996
+AA_46,Mouse,Logitech MouseMan,1987
+AA_47,Mouse,Apple Desktop Bus Mouse,1986
+AA_48,Mouse,Apple Lisa Mouse,1983
+AA_49,Mouse,Microsoft Mouse,1983
+AA_50,Mouse,Logitech P4,1984
+AB_01,Toy Gun,Daisy Buck Rogers XZ-31 Rocket Pistol,1934
+AB_02,Toy Gun,Hubley Atomic Disintegrator,1953
+AB_03,Toy Gun,Mattel Fanner 50,1957
+AB_04,Toy Gun,Worlds of Wonder Lazer Tag StarLyte,1986
+AB_05,Toy Gun,Nerf Blast-a-Ball,1989
+AB_06,Toy Gun,Larami Super Soaker 50,1991
+AB_07,Toy Gun,Larami Super Soaker CPS 2000,1996
+AB_08,Toy Gun,Nerf Ballzooka MP150,2000
+AB_09,Toy Gun,Larami Super Soaker Monster XL,2000
+AB_10,Toy Gun,Nerf Slingfire DX400,2001
+AB_11,Toy Gun,Larami Nerf Gyro Strike,2001
+AB_12,Toy Gun,Super Soaker Max-D 3000,2002
+AB_13,Toy Gun,Nerf Titan AS-V.1,2003
+AB_14,Toy Gun,Nerf Nite Finder,2003
+AB_15,Toy Gun,Lanard Total X-Stream Air Blast Bazooka,2003
+AB_16,Toy Gun,Buzz Bee Tek Six,2004
+AB_17,Toy Gun,Nerf Secret Strike AS-1,2004
+AB_18,Toy Gun,Nerf Dart Tag Hyperfire,2004
+AB_19,Toy Gun,Super Soaker Liquidator,2004
+AB_20,Toy Gun,Super Soaker Helix,2004
+AB_21,Toy Gun,Tiger Lazer Tag Team Ops Tagger,2004
+AB_22,Toy Gun,Nerf Maverick REV-6,2005
+AB_23,Toy Gun,Super Soaker Arctic Shock,2005
+AB_24,Toy Gun,Buzz Bee Air Warriors Mech Tommy 20,2006
+AB_25,Toy Gun,Nerf Longshot CS-6,2006
+AB_26,Toy Gun,Super Soaker Hydro Blitz,2007
+AB_27,Toy Gun,Buzz Bee Pirates Flintlock,2007
+AB_28,Toy Gun,Mattel Batman Wayne Tech Tri-Fire Blaster,2008
+AB_29,Toy Gun,Nerf Vulcan EBF-25,2008
+AB_30,Toy Gun,Super Soaker Quick Blast,2008
+AB_31,Toy Gun,Tiger Lazer Tag Phoenix LTX,2008
+AB_32,Toy Gun,Nerf Raider Rapid Fire CS-35,2009
+AB_33,Toy Gun,Buzz Bee Belt Blaster,2009
+AB_34,Toy Gun,Nerf Stampede ECS,2010
+AB_35,Toy Gun,WowWee Light Strike Assault Striker,2011
+AB_36,Toy Gun,Nerf Super Soaker Thunderstorm,2011
+AB_37,Toy Gun,Nerf Vortex Pyragon,2012
+AB_38,Toy Gun,Zuru X-Shot Vigilante,2012
+AB_39,Toy Gun,Hasbro Lazer Tag Augmented Reality Blaster,2012
+AB_40,Toy Gun,Nerf Mega Centurion,2013
+AB_41,Toy Gun,Mattel BOOMco Twisted Spinner,2014
+AB_42,Toy Gun,Nerf Rival Apollo XV-700,2015
+AB_43,Toy Gun,Nerf Doomlands Lawbringer,2015
+AB_44,Toy Gun,Nerf Super Soaker Soakzooka,2018
+AB_45,Toy Gun,Dart Zone MK-1,2019
+AB_46,Toy Gun,Nerf Ultra One,2019
+AB_47,Toy Gun,Nerf Super Soaker XP100,2020
+AB_48,Toy Gun,Zuru X-Shot Dino Striker,2020
+AB_49,Toy Gun,Dart Zone Nexus Pro,2020
+AB_50,Toy Gun,Nerf Hyper Rush-40,2021
+AC_01,Electric Kettle,Prometheus Electric Kettle,1905
+AC_02,Electric Kettle,Hotpoint Edison Electric Kettle,1906
+AC_03,Electric Kettle,AEG Peter Behrens Electric Kettle,1909
+AC_04,Electric Kettle,Swan Bulpitt Immersed Element Kettle,1922
+AC_05,Electric Kettle,GEC Electric Kettle 1922,1922
+AC_06,Electric Kettle,Russell Hobbs K1,1955
+AC_07,Electric Kettle,Russell Hobbs K2,1960
+AC_08,Electric Kettle,Russell Hobbs Futura,1972
+AC_09,Electric Kettle,Philips Alessi HD2001,1994
+AC_10,Electric Kettle,Siemens Porsche Design TW91100,1995
+AC_11,Electric Kettle,Russell Hobbs Millennium,1996
+AC_12,Electric Kettle,Philips HD4601,1999
+AC_13,Electric Kettle,Michael Graves Target Electric Kettle,2002
+AC_14,Electric Kettle,Rowenta Jasper Morrison Kettle,2004
+AC_15,Electric Kettle,Russell Hobbs Cafe Kettle 7410JP,2005
+AC_16,Electric Kettle,Siemens Porsche Design TW911P2,2006
+AC_17,Electric Kettle,Zojirushi CK-BA10,2008
+AC_18,Electric Kettle,Plusminuszero XKY-R010,2008
+AC_19,Electric Kettle,Tiger PFV-G100,2008
+AC_20,Electric Kettle,Electrolux Precision EEK6000,2008
+AC_21,Electric Kettle,Tefal Idylis Plus,2008
+AC_22,Electric Kettle,CCP Bonabona BZ-K03,2009
+AC_23,Electric Kettle,Zojirushi CK-GA08,2009
+AC_24,Electric Kettle,Electrolux Nero EEK4080,2009
+AC_25,Electric Kettle,Tiger PFY-A080,2009
+AC_26,Electric Kettle,Bodum Ettore Sottsass Kettle,2010
+AC_27,Electric Kettle,Toshiba PHK-800R,2010
+AC_28,Electric Kettle,Zojirushi CK-EA10,2010
+AC_29,Electric Kettle,Twinbird TP-D408W,2010
+AC_30,Electric Kettle,Tiger PCA-A080,2010
+AC_31,Electric Kettle,Panasonic NC-KT081,2011
+AC_32,Electric Kettle,Tefal Antoinette,2011
+AC_33,Electric Kettle,Doritech Kaguya PO-311,2011
+AC_34,Electric Kettle,Doritech PO-313,2012
+AC_35,Electric Kettle,Hario Power Kettle 2,2012
+AC_36,Electric Kettle,Hitachi HDK-08,2012
+AC_37,Electric Kettle,Tefal Faubourg,2012
+AC_38,Electric Kettle,Twinbird TP-4481R,2012
+AC_39,Electric Kettle,Tiger PCJ-A,2014
+AC_40,Electric Kettle,Balmuda The Pot,2016
+AC_41,Electric Kettle,Recolte Smart Kettle,2016
+AC_42,Electric Kettle,Onlili ONL-K01,2018
+AC_43,Electric Kettle,Tefal Maison,2018
+AC_44,Electric Kettle,DeLonghi Icona KBOE1220J,2018
+AC_45,Electric Kettle,Tiger PCL-A,2019
+AC_46,Electric Kettle,Tefal Matinee KO323AJP,2020
+AC_47,Electric Kettle,Zojirushi CK-DA10,2021
+AC_48,Electric Kettle,Kalita KEDP-X1,2021
+AC_49,Electric Kettle,Tiger PCS,2024
+AC_50,Electric Kettle,Zojirushi CK-LA08,2024
+AD_01,Toaster,General Electric D-12,1909
+AD_02,Toaster,Toastmaster 1A1,1925
+AD_03,Toaster,Crocker Wheeler Toast-O-Lator,1938
+AD_04,Toaster,Dualit Classic,1946
+AD_05,Toaster,Braun HT 1,1961
+AD_06,Toaster,Braun HT 2,1963
+AD_07,Toaster,Sanyo SK-V1F,1992
+AD_08,Toaster,Philips Alessi HD2000,1994
+AD_09,Toaster,Sunbeam Oster Toast Logic,1996
+AD_10,Toaster,Sanyo SK-J1,1999
+AD_11,Toaster,Sunbeam Toastamatic 2,2001
+AD_12,Toaster,Rowenta Jasper Morrison Toaster,2004
+AD_13,Toaster,Sanyo SK-WA2,2006
+AD_14,Toaster,Sanyo SK-WQ2,2006
+AD_15,Toaster,Siemens TT911P2,2006
+AD_16,Toaster,DeLonghi TT980J,2006
+AD_17,Toaster,Zojirushi ET-XA20,2006
+AD_18,Toaster,Plusminuszero XKT-R020,2007
+AD_19,Toaster,Toshiba HTR-H3,2007
+AD_20,Toaster,Zojirushi ET-SY85,2007
+AD_21,Toaster,National NT-59,2007
+AD_22,Toaster,Tiger KAG-A130,2007
+AD_23,Toaster,Toshiba HTR-H6,2007
+AD_24,Toaster,Sanyo SK-WF10,2008
+AD_25,Toaster,Twinbird TS-D017PB,2008
+AD_26,Toaster,Tiger KAC-A100,2008
+AD_27,Toaster,Muji M-TT10A,2008
+AD_28,Toaster,Zojirushi ET-FS28,2008
+AD_29,Toaster,Electrolux ETS6000,2008
+AD_30,Toaster,Tiger KAG-SI30,2008
+AD_31,Toaster,Twinbird TS-4654KT,2008
+AD_32,Toaster,Muji M-TR5A,2009
+AD_33,Toaster,Twinbird TS-4019B,2009
+AD_34,Toaster,Plusminuszero XKT-V210,2011
+AD_35,Toaster,Dualit Architect,2012
+AD_36,Toaster,Tiger KAE-G130,2012
+AD_37,Toaster,DeLonghi TTP220J,2013
+AD_38,Toaster,Twinbird TS-D424B,2013
+AD_39,Toaster,Muji Pop-Up Toaster,2014
+AD_40,Toaster,Muji Vertical Oven Toaster,2014
+AD_41,Toaster,Twinbird TS-D067B,2014
+AD_42,Toaster,Tiger KAO-A850,2015
+AD_43,Toaster,Balmuda The Toaster,2015
+AD_44,Toaster,Aladdin Graphite Grill and Toaster,2015
+AD_45,Toaster,Dualit Domus,2017
+AD_46,Toaster,BRUNO Toaster Grill,2017
+AD_47,Toaster,Panasonic Bistro NT-D700,2021
+AD_48,Toaster,Twinbird TS-D486,2023
+AD_49,Toaster,Balmuda ReBaker,2024
+AD_50,Toaster,Sharp Healsio AX-WT1,2024
+AE_01,Rice Cooker,Toshiba ER-4,1955
+AE_02,Rice Cooker,National EC-36,1956
+AE_03,Rice Cooker,Mitsubishi NJ-A10M,1988
+AE_04,Rice Cooker,Tiger JNK-R,1989
+AE_05,Rice Cooker,Toshiba RCK-X5M,1995
+AE_06,Rice Cooker,Sharp KS-LX10,1995
+AE_07,Rice Cooker,Tiger JAL-B550,1996
+AE_08,Rice Cooker,Hitachi RZ-XS10,2001
+AE_09,Rice Cooker,Zojirushi NS-ZA10,2001
+AE_10,Rice Cooker,Mitsubishi NJ-DV10,2001
+AE_11,Rice Cooker,Sanyo ECJ-DS35,2001
+AE_12,Rice Cooker,Muji Fukasawa Rice Cooker,2002
+AE_13,Rice Cooker,National SR-TG10C,2002
+AE_14,Rice Cooker,National SR-YA05,2002
+AE_15,Rice Cooker,Zojirushi NP-AA10,2002
+AE_16,Rice Cooker,Hitachi RZ-AD10,2003
+AE_17,Rice Cooker,Tiger JKA-B100,2003
+AE_18,Rice Cooker,Sanyo ECJ-EG10,2003
+AE_19,Rice Cooker,Zojirushi NP-DA10,2004
+AE_20,Rice Cooker,Toshiba RC-10KW,2004
+AE_21,Rice Cooker,Sanyo ECJ-VP10,2005
+AE_22,Rice Cooker,National SR-XE10,2005
+AE_23,Rice Cooker,Mitsubishi NJ-WS10,2006
+AE_24,Rice Cooker,Toshiba RC-10VS,2006
+AE_25,Rice Cooker,Tiger JKF-A100,2006
+AE_26,Rice Cooker,Sharp KS-H59,2006
+AE_27,Rice Cooker,Zojirushi RIZO NS-XAH05E,2007
+AE_28,Rice Cooker,Sharp KS-FA10,2007
+AE_29,Rice Cooker,Hitachi RZ-GV100J,2007
+AE_30,Rice Cooker,Sanyo ECJ-XP10,2007
+AE_31,Rice Cooker,Panasonic SR-SV101P,2008
+AE_32,Rice Cooker,Mitsubishi NJ-XS10J,2009
+AE_33,Rice Cooker,Hitachi RZ-JV100K,2009
+AE_34,Rice Cooker,Sanyo ECJ-XP2000,2010
+AE_35,Rice Cooker,Panasonic SR-DF101,2011
+AE_36,Rice Cooker,Toshiba RC-10VPF,2012
+AE_37,Rice Cooker,Sharp KS-PX10A,2012
+AE_38,Rice Cooker,Hitachi RZ-W2000K,2012
+AE_39,Rice Cooker,Toshiba RC-10VWG,2013
+AE_40,Rice Cooker,Tiger JPX-A100,2014
+AE_41,Rice Cooker,Hitachi RZ-VS2M,2014
+AE_42,Rice Cooker,Mitsubishi NJ-AW106,2015
+AE_43,Rice Cooker,Vermicular RicePot,2016
+AE_44,Rice Cooker,Balmuda The Gohan,2017
+AE_45,Rice Cooker,siroca Kamado-san Denki,2018
+AE_46,Rice Cooker,Xiaomi Mi Mini Rice Cooker,2018
+AE_47,Rice Cooker,Iris Ohyama RC-IL50,2021
+AE_48,Rice Cooker,Zojirushi NW-FA10,2022
+AE_49,Rice Cooker,Elecom LiFERE Compact IH Rice Cooker,2023
+AE_50,Rice Cooker,Nitori EP2S01,2023
+BB_01,Camera,Canon EOS R1,2024
+BB_02,Camera,OM System OM-1 Mark II,2024
+BB_03,Camera,Sony ??9 III,2023
+BB_04,Camera,Sony ??7C II,2023
+BB_05,Camera,Sony ??6700,2023
+BB_06,Camera,Canon EOS R10,2023
+BB_07,Camera,Canon EOS R50,2023
+BB_08,Camera,Nikon Z8,2023
+BB_09,Camera,Nikon Zf,2023
+BB_10,Camera,Fujifilm X-S20,2023
+BB_11,Camera,Fujifilm GFX100 II,2023
+BB_12,Camera,Panasonic Lumix S5 II,2023
+BB_13,Camera,Leica Q3,2023
+BB_14,Camera,Leica SL2-S,2023
+BB_15,Camera,Sony ??7R V,2022
+BB_16,Camera,Canon EOS R6 Mark II,2022
+BB_17,Camera,Fujifilm X-T5,2022
+BB_18,Camera,Fujifilm X-H2,2022
+BB_19,Camera,Panasonic Lumix GH6,2022
+BB_20,Camera,Sony ??7 IV,2021
+BB_21,Camera,Nikon Z9,2021
+BB_22,Camera,Sigma fp L,2021
+BB_23,Camera,Canon EOS R5,2020
+BB_24,Camera,Nikon Z6 II,2020
+BB_25,Camera,Nikon Z7 II,2020
+BB_26,Camera,Sony ??7,2013
+BB_27,Camera,Fujifilm X100,2011
+BB_28,Camera,GoPro HD Hero,2010
+BB_29,Camera,Panasonic Lumix GH1,2009
+BB_30,Camera,Nikon D90,2008
+BB_31,Camera,Nikon D3,2007
+BB_32,Camera,Canon EOS 5D,2004
+BB_33,Camera,Canon EOS 300D Digital Rebel,2003
+BB_34,Camera,Sony Cyber-shot DSC-F717,2002
+BB_35,Camera,Canon EOS-1D,2001
+BB_36,Camera,Canon PowerShot G1,2000
+BB_37,Camera,Canon Digital IXUS,2000
+BB_38,Camera,Nikon D1,1999
+BB_39,Camera,Apple QuickTake 100,1994
+BB_40,Camera,Kodak DCS 100,1991
+BB_41,Camera,Minolta Maxxum 7000,1985
+BB_42,Camera,Nikon FM2,1982
+BB_43,Camera,Olympus XA,1979
+BB_44,Camera,Canon AE-1,1981
+BB_45,Camera,Pentax K1000,1976
+BB_46,Camera,Polaroid SX-70,1972
+BB_47,Camera,Olympus OM-1 (film),1972
+BB_48,Camera,Nikon F,1959
+BB_49,Camera,Hasselblad 500C,1957
+BB_50,Camera,Leica M3,1954
+CC_01,Gaming Console,Nintendo Switch 2,2025
+CC_02,Gaming Console,Valve Steam Deck,2022
+CC_03,Gaming Console,Sony PlayStation 5,2020
+CC_04,Gaming Console,Microsoft Xbox Series X,2020
+CC_05,Gaming Console,Nintendo Switch,2017
+CC_06,Gaming Console,Sony PlayStation 4,2013
+CC_07,Gaming Console,Microsoft Xbox One,2013
+CC_08,Gaming Console,Ouya,2013
+CC_09,Gaming Console,Nintendo Wii U,2012
+CC_10,Gaming Console,Sony PlayStation Vita,2011
+CC_11,Gaming Console,Nintendo 3DS,2011
+CC_12,Gaming Console,Sony PSP Go,2009
+CC_13,Gaming Console,Nintendo DSi,2008
+CC_14,Gaming Console,Sony PlayStation 3,2006
+CC_15,Gaming Console,Nintendo Wii,2006
+CC_16,Gaming Console,Nintendo DS Lite,2005
+CC_17,Gaming Console,Microsoft Xbox 360,2005
+CC_18,Gaming Console,Nintendo DS,2004
+CC_19,Gaming Console,Sony PSP,2004
+CC_20,Gaming Console,Nintendo Game Boy Advance SP,2003
+CC_21,Gaming Console,Microsoft Xbox,2001
+CC_22,Gaming Console,Nintendo GameCube,2001
+CC_23,Gaming Console,Nintendo Game Boy Advance,2001
+CC_24,Gaming Console,Sony PlayStation 2,2000
+CC_25,Gaming Console,Sega Dreamcast,1999
+CC_26,Gaming Console,Nintendo Game Boy Color,1998
+CC_27,Gaming Console,Nintendo 64,1996
+CC_28,Gaming Console,Sony PlayStation,1995
+CC_29,Gaming Console,Sega Saturn,1995
+CC_30,Gaming Console,Atari Jaguar,1993
+CC_31,Gaming Console,3DO Interactive Multiplayer,1993
+CC_32,Gaming Console,Super Nintendo (SNES),1991
+CC_33,Gaming Console,Philips CD-i,1993
+CC_34,Gaming Console,Sega Game Gear,1990
+CC_35,Gaming Console,SNK Neo Geo AES,1990
+CC_36,Gaming Console,Sega Genesis / Mega Drive,1989
+CC_37,Gaming Console,TurboGrafx-16 / PC Engine,1989
+CC_38,Gaming Console,Nintendo Game Boy,1989
+CC_39,Gaming Console,Atari Lynx,1989
+CC_40,Gaming Console,Sega Master System,1986
+CC_41,Gaming Console,Atari 7800,1986
+CC_42,Gaming Console,Nintendo Entertainment System (NES),1985
+CC_43,Gaming Console,Sega SG-1000,1983
+CC_44,Gaming Console,ColecoVision,1982
+CC_45,Gaming Console,Vectrex,1982
+CC_46,Gaming Console,Atari 5200,1982
+CC_47,Gaming Console,Mattel Intellivision,1979
+CC_48,Gaming Console,Atari 2600 (VCS),1977
+CC_49,Gaming Console,Fairchild Channel F,1976
+CC_50,Gaming Console,Magnavox Odyssey,1972
+DD_01,Bluetooth Speaker,JBL Clip 5,2024
+DD_02,Bluetooth Speaker,Apple HomePod 2nd gen,2023
+DD_03,Bluetooth Speaker,Sonos Era 300,2023
+DD_04,Bluetooth Speaker,JBL Boombox 3,2022
+DD_05,Bluetooth Speaker,Sony SRS-XV900,2022
+DD_06,Bluetooth Speaker,Devialet Mania,2022
+DD_07,Bluetooth Speaker,Amazon Echo Show 10 3rd gen,2021
+DD_08,Bluetooth Speaker,JBL Charge 5,2021
+DD_09,Bluetooth Speaker,Bose SoundLink Flex,2021
+DD_10,Bluetooth Speaker,Amazon Echo Dot 4th gen,2020
+DD_11,Bluetooth Speaker,Sony LSPX-S2 Glass Sound Speaker,2019
+DD_12,Bluetooth Speaker,Sonos Move,2019
+DD_13,Bluetooth Speaker,Google Nest Mini 2nd gen,2019
+DD_14,Bluetooth Speaker,Bang & Olufsen Beosound Edge,2018
+DD_15,Bluetooth Speaker,Marshall Stanmore II,2018
+DD_16,Bluetooth Speaker,Ultimate Ears UE Boom 3,2018
+DD_17,Bluetooth Speaker,Amazon Echo Spot 1st gen,2017
+DD_18,Bluetooth Speaker,Bose SoundLink Micro,2017
+DD_19,Bluetooth Speaker,Ultimate Ears Wonderboom,2017
+DD_20,Bluetooth Speaker,Bose SoundWear Companion,2017
+DD_21,Bluetooth Speaker,Sony SRS-WS1 Wearable Neck Speaker,2017
+DD_22,Bluetooth Speaker,Bose SoundLink Revolve,2017
+DD_23,Bluetooth Speaker,JBL Flip 4,2017
+DD_24,Bluetooth Speaker,Anker SoundCore,2016
+DD_25,Bluetooth Speaker,Bose SoundLink Mini II,2015
+DD_26,Bluetooth Speaker,Devialet Phantom I,2015
+DD_27,Bluetooth Speaker,Mars by Crazybaby,2015
+DD_28,Bluetooth Speaker,UE Roll,2015
+DD_29,Bluetooth Speaker,JBL Xtreme,2015
+DD_30,Bluetooth Speaker,Marshall Kilburn,2015
+DD_31,Bluetooth Speaker,UE Megaboom,2015
+DD_32,Bluetooth Speaker,Bose SoundLink Colour,2014
+DD_33,Bluetooth Speaker,Fugoo Style,2014
+DD_34,Bluetooth Speaker,Ultimate Ears UE Boom,2013
+DD_35,Bluetooth Speaker,JBL Charge,2013
+DD_36,Bluetooth Speaker,Bose SoundLink Mini,2013
+DD_37,Bluetooth Speaker,JBL Pulse,2013
+DD_38,Bluetooth Speaker,Bang & Olufsen Beoplay A9,2012
+DD_39,Bluetooth Speaker,Beats Pill,2012
+DD_40,Bluetooth Speaker,JBL Flip,2012
+DD_41,Bluetooth Speaker,Jawbone Big Jambox,2012
+DD_42,Bluetooth Speaker,Jabra Solemate,2012
+DD_43,Bluetooth Speaker,Bose SoundLink Wireless Mobile,2011
+DD_44,Bluetooth Speaker,Braven 600,2011
+DD_45,Bluetooth Speaker,Logitech Wireless Boombox,2011
+DD_46,Bluetooth Speaker,Creative D100,2010
+DD_47,Bluetooth Speaker,Jawbone Jambox,2010
+DD_48,Bluetooth Speaker,Soundmatters foxL,2008
+DD_49,Bluetooth Speaker,Sony Ericsson MBS-100,2007
+DD_50,Bluetooth Speaker,Philips Shoqbox PSS110,2008
+EE_01,Over-ear headphones,Sonos Ace,2024
+EE_02,Over-ear headphones,Bose QuietComfort Ultra,2023
+EE_03,Over-ear headphones,Beats Studio Pro,2023
+EE_04,Over-ear headphones,Sony WH-1000XM5,2022
+EE_05,Over-ear headphones,Bowers & Wilkins Px8,2022
+EE_06,Over-ear headphones,Sennheiser Momentum 4 Wireless,2022
+EE_07,Over-ear headphones,Focal Bathys,2022
+EE_08,Over-ear headphones,Bose QC45,2021
+EE_09,Over-ear headphones,Apple AirPods Max,2020
+EE_10,Over-ear headphones,Bang & Olufsen Beoplay H95,2020
+EE_11,Over-ear headphones,Sony WH-1000XM4,2020
+EE_12,Over-ear headphones,Bowers & Wilkins PX7,2019
+EE_13,Over-ear headphones,Bose Noise Cancelling Headphones 700,2019
+EE_14,Over-ear headphones,Sennheiser HD 820,2018
+EE_15,Over-ear headphones,Microsoft Surface Headphones,2018
+EE_16,Over-ear headphones,Sony WH-1000XM3,2018
+EE_17,Over-ear headphones,HiFiMan Sundara,2018
+EE_18,Over-ear headphones,Bang & Olufsen Beoplay H9 (2nd gen),2017
+EE_19,Over-ear headphones,SteelSeries Arctis 7,2017
+EE_20,Over-ear headphones,Bose QuietComfort 35 II,2017
+EE_21,Over-ear headphones,Beats Studio 3 Wireless,2017
+EE_22,Over-ear headphones,Sennheiser HD 800S,2016
+EE_23,Over-ear headphones,Focal Utopia,2016
+EE_24,Over-ear headphones,Bose QC35,2016
+EE_25,Over-ear headphones,HyperX Cloud II,2015
+EE_26,Over-ear headphones,Master & Dynamic MH40,2014
+EE_27,Over-ear headphones,Audio-Technica ATH-M50x,2014
+EE_28,Over-ear headphones,Philips Fidelio X2,2014
+EE_29,Over-ear headphones,Bose QuietComfort 25,2014
+EE_30,Over-ear headphones,Sennheiser Momentum,2012
+EE_31,Over-ear headphones,V-Moda Crossfade M-100,2012
+EE_32,Over-ear headphones,Sony MDR-1R,2012
+EE_33,Over-ear headphones,Audeze LCD-2,2010
+EE_34,Over-ear headphones,Sennheiser HD 800,2009
+EE_35,Over-ear headphones,Beats Studio (original),2008
+EE_36,Over-ear headphones,Audio-Technica ATH-M50,2007
+EE_37,Over-ear headphones,AKG K701,2005
+EE_38,Over-ear headphones,Sennheiser HD 650,2003
+EE_39,Over-ear headphones,Bose QuietComfort 2,2003
+EE_40,Over-ear headphones,Bose QuietComfort,2002
+EE_41,Over-ear headphones,Sennheiser HD 600,1997
+EE_42,Over-ear headphones,Grado SR60,1994
+EE_43,Over-ear headphones,Sennheiser HD 580,1993
+EE_44,Over-ear headphones,Sony MDR-7506,1991
+EE_45,Over-ear headphones,Sennheiser HD 25,1988
+EE_46,Over-ear headphones,Beyerdynamic DT 770 Pro,1989
+EE_47,Over-ear headphones,Sony MDR-V6,1985
+EE_48,Over-ear headphones,AKG K240,1975
+EE_49,Over-ear headphones,Sennheiser HD 414,1968
+EE_50,Over-ear headphones,Koss SP/3,1958
+FF_01,Mobile Phone,Huawei Mate XT Ultimate Design,2024
+FF_02,Mobile Phone,Apple iPhone 16 Pro,2024
+FF_03,Mobile Phone,Apple iPhone 15 Pro,2023
+FF_04,Mobile Phone,Nothing Phone (2),2023
+FF_05,Mobile Phone,Nothing Phone (1),2022
+FF_06,Mobile Phone,Samsung Galaxy Z Flip,2020
+FF_07,Mobile Phone,Microsoft Surface Duo,2020
+FF_08,Mobile Phone,CAT S62 Pro,2020
+FF_09,Mobile Phone,OnePlus 8 Pro,2020
+FF_10,Mobile Phone,Samsung Galaxy Fold,2019
+FF_11,Mobile Phone,Huawei Mate X,2019
+FF_12,Mobile Phone,Motorola Razr (2019),2019
+FF_13,Mobile Phone,Palm Phone,2018
+FF_14,Mobile Phone,Google Pixel 3,2018
+FF_15,Mobile Phone,Razer Phone,2017
+FF_16,Mobile Phone,Apple iPhone X,2017
+FF_17,Mobile Phone,LG G5,2016
+FF_18,Mobile Phone,Xiaomi Mi MIX,2016
+FF_19,Mobile Phone,Google Pixel,2016
+FF_20,Mobile Phone,Samsung Galaxy S6 Edge,2015
+FF_21,Mobile Phone,Apple iPhone 6,2014
+FF_22,Mobile Phone,HTC One (M7),2013
+FF_23,Mobile Phone,Nokia Lumia 920,2012
+FF_24,Mobile Phone,Samsung Galaxy Note,2011
+FF_25,Mobile Phone,Samsung Galaxy S,2010
+FF_26,Mobile Phone,Apple iPhone 4,2010
+FF_27,Mobile Phone,HTC Dream / T-Mobile G1,2008
+FF_28,Mobile Phone,BlackBerry Bold 9000,2008
+FF_29,Mobile Phone,Apple iPhone,2007
+FF_30,Mobile Phone,Nokia N95,2007
+FF_31,Mobile Phone,LG Chocolate KG800,2006
+FF_32,Mobile Phone,Sony Ericsson W800 Walkman,2005
+FF_33,Mobile Phone,Motorola RAZR V3,2004
+FF_34,Mobile Phone,BlackBerry 6210,2003
+FF_35,Mobile Phone,Nokia N-Gage,2003
+FF_36,Mobile Phone,Palm Treo 600,2003
+FF_37,Mobile Phone,Nokia 1100,2003
+FF_38,Mobile Phone,Nokia 6600,2003
+FF_39,Mobile Phone,T-Mobile Sidekick / Danger Hiptop,2002
+FF_40,Mobile Phone,Sanyo SCP-5300,2002
+FF_41,Mobile Phone,Ericsson R380,2000
+FF_42,Mobile Phone,Nokia 3210,1999
+FF_43,Mobile Phone,Nokia 7110,1999
+FF_44,Mobile Phone,Nokia 5110,1998
+FF_45,Mobile Phone,Motorola StarTAC,1996
+FF_46,Mobile Phone,Nokia 9000 Communicator,1996
+FF_47,Mobile Phone,Nokia 8110,1996
+FF_48,Mobile Phone,IBM Simon,1994
+FF_49,Mobile Phone,Motorola MicroTAC 9800X,1989
+FF_50,Mobile Phone,Motorola DynaTAC 8000X,1983
+GG_01,Controllers,Sony DualSense Edge,2023
+GG_02,Controllers,8BitDo Ultimate Controller,2022
+GG_03,Controllers,Sony DualSense,2020
+GG_04,Controllers,Microsoft Xbox Wireless Controller (Series X|S),2020
+GG_05,Controllers,Backbone One,2020
+GG_06,Controllers,Razer Kishi,2020
+GG_07,Controllers,Microsoft Xbox Elite Series 2,2019
+GG_08,Controllers,Hori Split Pad Pro,2019
+GG_09,Controllers,Astro C40 TR,2019
+GG_10,Controllers,Microsoft Xbox Adaptive Controller,2018
+GG_11,Controllers,8BitDo SN30 Pro,2018
+GG_12,Controllers,Nintendo Switch Joy-Con,2017
+GG_13,Controllers,Nintendo Switch Pro Controller,2017
+GG_14,Controllers,Oculus Touch Controllers,2016
+GG_15,Controllers,Microsoft Xbox Elite Wireless Controller,2015
+GG_16,Controllers,Steam Controller,2015
+GG_17,Controllers,Logitech G29 Driving Force,2015
+GG_18,Controllers,Sony DualShock 4,2013
+GG_19,Controllers,Microsoft Xbox One controller,2013
+GG_20,Controllers,Nintendo Wii U GamePad,2012
+GG_21,Controllers,Nintendo Wii U Pro Controller,2012
+GG_22,Controllers,Logitech F310,2010
+GG_23,Controllers,Sony PlayStation Move,2010
+GG_24,Controllers,Microsoft Kinect,2010
+GG_25,Controllers,Sony DualShock 3,2007
+GG_26,Controllers,Nintendo Wii Remote,2006
+GG_27,Controllers,Nintendo Wii Nunchuk,2006
+GG_28,Controllers,Nintendo Wii Classic Controller,2009
+GG_29,Controllers,Microsoft Xbox 360 controller,2005
+GG_30,Controllers,Nintendo WaveBird,2002
+GG_31,Controllers,Microsoft Xbox Controller S,2002
+GG_32,Controllers,"Microsoft Xbox ""Duke"" controller",2001
+GG_33,Controllers,Nintendo GameCube controller,2001
+GG_34,Controllers,Sony DualShock 2,2000
+GG_35,Controllers,Sega Dreamcast controller,1999
+GG_36,Controllers,Sony DualShock,1997
+GG_37,Controllers,Nintendo 64 controller,1996
+GG_38,Controllers,Microsoft SideWinder 3D Pro,1996
+GG_39,Controllers,Sega Saturn 3D Control Pad,1996
+GG_40,Controllers,Sony PlayStation controller,1995
+GG_41,Controllers,Sega Genesis 6-Button Pad,1993
+GG_42,Controllers,SNES Controller,1991
+GG_43,Controllers,Gravis PC GamePad,1991
+GG_44,Controllers,Sega Genesis 3-button pad,1989
+GG_45,Controllers,Nintendo Power Glove,1989
+GG_46,Controllers,NES Advantage,1987
+GG_47,Controllers,NES Controller,1985
+GG_48,Controllers,Nintendo NES Zapper,1985
+GG_49,Controllers,Competition Pro Joystick,1983
+GG_50,Controllers,Atari CX40 Joystick,1977
+HH_01,Keyboards,ASUS ROG Azoth,2023
+HH_02,Keyboards,Lofree Flow,2023
+HH_03,Keyboards,NuPhy Air60,2022
+HH_04,Keyboards,Logitech MX Mechanical,2022
+HH_05,Keyboards,Wooting Two HE,2022
+HH_06,Keyboards,Kinesis Advantage 360,2022
+HH_07,Keyboards,Wooting 60HE,2022
+HH_08,Keyboards,Apple Magic Keyboard with Touch ID,2021
+HH_09,Keyboards,Glorious GMMK Pro,2021
+HH_10,Keyboards,Keychron Q1,2021
+HH_11,Keyboards,ZSA Moonlander,2020
+HH_12,Keyboards,Logitech G915,2019
+HH_13,Keyboards,SteelSeries Apex Pro,2019
+HH_14,Keyboards,Logitech MX Keys,2019
+HH_15,Keyboards,HHKB Professional Hybrid Type-S,2019
+HH_16,Keyboards,Razer Huntsman,2018
+HH_17,Keyboards,Drop CTRL,2018
+HH_18,Keyboards,Anne Pro 2,2018
+HH_19,Keyboards,Ducky One 2 Mini,2018
+HH_20,Keyboards,Keychron K1,2017
+HH_21,Keyboards,Microsoft Surface Ergonomic Keyboard,2016
+HH_22,Keyboards,Apple Magic Keyboard,2015
+HH_23,Keyboards,ErgoDox EZ,2015
+HH_24,Keyboards,Vortex Pok3r,2015
+HH_25,Keyboards,Logitech K380,2015
+HH_26,Keyboards,Corsair K70,2014
+HH_27,Keyboards,Das Keyboard 4 Professional,2014
+HH_28,Keyboards,Microsoft Sculpt Ergonomic Keyboard,2013
+HH_29,Keyboards,WASD Code Keyboard,2013
+HH_30,Keyboards,Ducky Shine 3,2013
+HH_31,Keyboards,Filco Majestouch 2,2011
+HH_32,Keyboards,CM Storm QuickFire Rapid,2011
+HH_33,Keyboards,Razer BlackWidow,2010
+HH_34,Keyboards,Das Keyboard Model S Professional,2008
+HH_35,Keyboards,Art Lebedev Optimus Maximus,2008
+HH_36,Keyboards,Apple Aluminum Keyboard (A1243),2007
+HH_37,Keyboards,Logitech diNovo Edge,2006
+HH_38,Keyboards,Apple Wireless Keyboard,2003
+HH_39,Keyboards,Kinesis Advantage,2002
+HH_40,Keyboards,Topre Realforce,2001
+HH_41,Keyboards,Happy Hacking Keyboard Professional,1996
+HH_42,Keyboards,Dell AT101W,1995
+HH_43,Keyboards,Microsoft Natural Keyboard,1994
+HH_44,Keyboards,Kinesis Contoured Keyboard,1992
+HH_45,Keyboards,Apple Extended Keyboard II,1990
+HH_46,Keyboards,Cherry G80-3000,1988
+HH_47,Keyboards,Apple Extended Keyboard,1987
+HH_48,Keyboards,Northgate OmniKey 102,1987
+HH_49,Keyboards,IBM Model M,1985
+HH_50,Keyboards,IBM Model F,1981
+II_01,Computer Monitor,Alienware AW3225QF,2024
+II_02,Computer Monitor,Samsung Odyssey OLED G9,2023
+II_03,Computer Monitor,Apple Studio Display,2022
+II_04,Computer Monitor,LG DualUp 28MQ780,2022
+II_05,Computer Monitor,Alienware AW3423DW QD-OLED,2022
+II_06,Computer Monitor,Samsung Odyssey Neo G9,2021
+II_07,Computer Monitor,Samsung Odyssey G9,2020
+II_08,Computer Monitor,Apple Pro Display XDR,2019
+II_09,Computer Monitor,ASUS ProArt PA32UCX,2019
+II_10,Computer Monitor,ASUS ROG Swift PG27UQ,2018
+II_11,Computer Monitor,AOC C24G1,2018
+II_12,Computer Monitor,Samsung CHG90,2017
+II_13,Computer Monitor,BenQ Zowie XL2546,2017
+II_14,Computer Monitor,BenQ SW271,2017
+II_15,Computer Monitor,LG UltraFine 5K,2016
+II_16,Computer Monitor,ASUS ROG Swift PG279Q,2015
+II_17,Computer Monitor,Acer Predator X34,2015
+II_18,Computer Monitor,Dell UltraSharp UP2715K,2014
+II_19,Computer Monitor,LG 34UC97 Curved UltraWide,2014
+II_20,Computer Monitor,ASUS ROG Swift PG278Q,2014
+II_21,Computer Monitor,LG 34UM95 UltraWide,2014
+II_22,Computer Monitor,ASUS VG248QE,2013
+II_23,Computer Monitor,Apple Thunderbolt Display,2011
+II_24,Computer Monitor,Dell UltraSharp U2412M,2011
+II_25,Computer Monitor,Dell UltraSharp U2711,2010
+II_26,Computer Monitor,Samsung SyncMaster P2350,2009
+II_27,Computer Monitor,"Apple LED Cinema Display 24""",2008
+II_28,Computer Monitor,HP DreamColor LP2480zx,2008
+II_29,Computer Monitor,Dell 3008WFP,2008
+II_30,Computer Monitor,Dell UltraSharp 3007WFP,2006
+II_31,Computer Monitor,HP LP3065,2006
+II_32,Computer Monitor,Dell UltraSharp 2405FPW,2005
+II_33,Computer Monitor,"Apple Cinema Display 30""",2004
+II_34,Computer Monitor,Dell UltraSharp 2001FP,2003
+II_35,Computer Monitor,"Apple Cinema HD Display 23""",2002
+II_36,Computer Monitor,Mitsubishi Diamond Pro 2070SB,2002
+II_37,Computer Monitor,IBM T220,2001
+II_38,Computer Monitor,Sony GDM-FW900,2000
+II_39,Computer Monitor,"Apple Cinema Display 22""",1999
+II_40,Computer Monitor,SGI 1600SW,1998
+II_41,Computer Monitor,"Apple Studio Display 15"" LCD",1998
+II_42,Computer Monitor,Sony GDM-F500,1998
+II_43,Computer Monitor,Macintosh Portrait Display,1989
+II_44,Computer Monitor,AppleColor High-Resolution RGB Monitor,1987
+II_45,Computer Monitor,Commodore 1084,1987
+II_46,Computer Monitor,Radius Full Page Display,1987
+II_47,Computer Monitor,NEC MultiSync,1985
+II_48,Computer Monitor,Commodore 1702,1983
+II_49,Computer Monitor,IBM 5151 Monochrome Display,1983
+II_50,Computer Monitor,IBM 5153 Color Display,1983
+JJ_01,VR/AR Headset,Apple Vision Pro,2024
+JJ_02,VR/AR Headset,Meta Quest 3S,2024
+JJ_03,VR/AR Headset,Meta Quest 3,2023
+JJ_04,VR/AR Headset,PlayStation VR2,2023
+JJ_05,VR/AR Headset,Bigscreen Beyond,2023
+JJ_06,VR/AR Headset,Meta Quest Pro,2022
+JJ_07,VR/AR Headset,Pico 4,2022
+JJ_08,VR/AR Headset,XREAL Air,2022
+JJ_09,VR/AR Headset,Magic Leap 2,2022
+JJ_10,VR/AR Headset,Varjo Aero,2021
+JJ_11,VR/AR Headset,Meta Quest 2,2020
+JJ_12,VR/AR Headset,HP Reverb G2,2020
+JJ_13,VR/AR Headset,Varjo XR-3,2020
+JJ_14,VR/AR Headset,Valve Index,2019
+JJ_15,VR/AR Headset,Oculus Quest,2019
+JJ_16,VR/AR Headset,Oculus Rift S,2019
+JJ_17,VR/AR Headset,Microsoft HoloLens 2,2019
+JJ_18,VR/AR Headset,HTC Vive Cosmos,2019
+JJ_19,VR/AR Headset,Oculus Go,2018
+JJ_20,VR/AR Headset,Magic Leap One,2018
+JJ_21,VR/AR Headset,HTC Vive Pro,2018
+JJ_22,VR/AR Headset,Vuzix Blade,2018
+JJ_23,VR/AR Headset,Lenovo Mirage Solo,2018
+JJ_24,VR/AR Headset,Samsung Odyssey+,2018
+JJ_25,VR/AR Headset,Acer Windows Mixed Reality AH101,2017
+JJ_26,VR/AR Headset,Microsoft HoloLens,2016
+JJ_27,VR/AR Headset,PlayStation VR,2016
+JJ_28,VR/AR Headset,HTC Vive,2016
+JJ_29,VR/AR Headset,Oculus Rift CV1,2016
+JJ_30,VR/AR Headset,Google Daydream View,2016
+JJ_31,VR/AR Headset,Razer OSVR HDK2,2016
+JJ_32,VR/AR Headset,Samsung Gear VR,2015
+JJ_33,VR/AR Headset,Google Cardboard,2014
+JJ_34,VR/AR Headset,Oculus Rift DK2,2014
+JJ_35,VR/AR Headset,Zeiss VR One,2014
+JJ_36,VR/AR Headset,Epson Moverio BT-200,2014
+JJ_37,VR/AR Headset,Oculus Rift DK1,2013
+JJ_38,VR/AR Headset,Google Glass Explorer Edition,2013
+JJ_39,VR/AR Headset,Carl Zeiss Cinemizer OLED,2012
+JJ_40,VR/AR Headset,Sony HMZ-T1,2011
+JJ_41,VR/AR Headset,Vuzix iWear VR920,2007
+JJ_42,VR/AR Headset,eMagin Z800 3DVisor,2008
+JJ_43,VR/AR Headset,Virtual Research V8,2000
+JJ_44,VR/AR Headset,Sony Glasstron,1997
+JJ_45,VR/AR Headset,Nintendo Virtual Boy,1995
+JJ_46,VR/AR Headset,Forte VFX1,1993
+JJ_47,VR/AR Headset,Virtual I/O i-glasses,1995
+JJ_48,VR/AR Headset,Virtuality Visette,1991
+JJ_49,VR/AR Headset,VPL EyePhone,1987
+JJ_50,VR/AR Headset,Sword of Damocles HMD,1955
+KK_01,Drone,DJI Neo,2024
+KK_02,Drone,DJI Avata 2,2024
+KK_03,Drone,DJI Mini 4 Pro,2023
+KK_04,Drone,HoverAir X1,2023
+KK_05,Drone,DJI Air 3,2023
+KK_06,Drone,DJI Avata,2022
+KK_07,Drone,DJI Mini 3 Pro,2022
+KK_08,Drone,Autel EVO Nano+,2022
+KK_09,Drone,DJI FPV,2021
+KK_10,Drone,DJI Air 2S,2021
+KK_11,Drone,DJI Mavic 3,2021
+KK_12,Drone,DJI Mini 2,2020
+KK_13,Drone,DJI Mavic Air 2,2020
+KK_14,Drone,Autel EVO II,2020
+KK_15,Drone,DJI Matrice 300 RTK,2020
+KK_16,Drone,Skydio 2,2019
+KK_17,Drone,Parrot Anafi,2018
+KK_18,Drone,DJI Mavic Air,2018
+KK_19,Drone,DJI Mavic 2 Pro,2018
+KK_20,Drone,Ryze Tello,2018
+KK_21,Drone,DJI Spark,2017
+KK_22,Drone,Holy Stone HS100,2017
+KK_23,Drone,GoPro Karma,2016
+KK_24,Drone,DJI Mavic Pro,2016
+KK_25,Drone,DJI Phantom 4,2016
+KK_26,Drone,Yuneec Typhoon H,2016
+KK_27,Drone,DJI Phantom 4 Pro,2016
+KK_28,Drone,DJI Inspire 2,2016
+KK_29,Drone,Parrot Disco,2016
+KK_30,Drone,3DR Solo,2015
+KK_31,Drone,DJI Phantom 3,2015
+KK_32,Drone,Parrot Bebop 2,2015
+KK_33,Drone,Yuneec Typhoon Q500 4K,2015
+KK_34,Drone,DJI Inspire 1,2014
+KK_35,Drone,Syma X5C,2014
+KK_36,Drone,Cheerson CX-10,2014
+KK_37,Drone,3DR Iris+,2014
+KK_38,Drone,Parrot Bebop,2014
+KK_39,Drone,DJI Phantom 1,2013
+KK_40,Drone,Walkera QR X350,2013
+KK_41,Drone,Hubsan X4,2013
+KK_42,Drone,Blade Nano QX,2013
+KK_43,Drone,DJI Phantom 2,2013
+KK_44,Drone,Blade mQX,2012
+KK_45,Drone,DJI Flame Wheel F450,2011
+KK_46,Drone,Parrot AR.Drone,2010
+KK_47,Drone,AscTec Hummingbird,2008
+KK_48,Drone,MikroKopter Quadrocopter,2005
+KK_49,Drone,Silverlit X-UFO,2005
+KK_50,Drone,Draganflyer,1999
+LL_01,Water Purifier,Brita Haushaltswasserfilter I,1970
+LL_02,Water Purifier,Cleansui Petit,1993
+LL_03,Water Purifier,Torayvino Cassetty,1994
+LL_04,Water Purifier,PUR Faucet Mount Filter,1994
+LL_05,Water Purifier,TEAC Ion Crista IC-5000,1998
+LL_06,Water Purifier,TYK Puria UCD,1998
+LL_07,Water Purifier,Toshiba RJP-15B,1998
+LL_08,Water Purifier,Berkey Big Berkey,1999
+LL_09,Water Purifier,Torayvino Cassetty MK8,2001
+LL_10,Water Purifier,Ohjic Magnaforce Lusso,2000
+LL_11,Water Purifier,National PJ-120MRF,2001
+LL_12,Water Purifier,Infinity Japan Fountain Cure,2001
+LL_13,Water Purifier,Cleansui SuperSTX SSX880,2001
+LL_14,Water Purifier,Torayvino Super Check,2002
+LL_15,Water Purifier,National PJ-A301,2002
+LL_16,Water Purifier,Cleansui CSP1,2002
+LL_17,Water Purifier,Ohjic Aquaforce Garuda,2002
+LL_18,Water Purifier,Ohjic Kyanos,2002
+LL_19,Water Purifier,NGK C1 Standard,2002
+LL_20,Water Purifier,NGK C1 Wall,2002
+LL_21,Water Purifier,Cleansui CSP4 Pitcher,2004
+LL_22,Water Purifier,National PJ-A303,2005
+LL_23,Water Purifier,Torayvino Aquameister,2007
+LL_24,Water Purifier,National TK7507,2007
+LL_25,Water Purifier,Coway CHP-06DL,2007
+LL_26,Water Purifier,Coway CHP-06ER,2007
+LL_27,Water Purifier,Cleansui Mono MD101,2007
+LL_28,Water Purifier,Brita Navelia,2008
+LL_29,Water Purifier,Torayvino PT301,2008
+LL_30,Water Purifier,National TK-PA20,2008
+LL_31,Water Purifier,Mavea Elemaris,2008
+LL_32,Water Purifier,Panasonic TK-AP10,2009
+LL_33,Water Purifier,Cleansui CB013,2010
+LL_34,Water Purifier,Brita Liquelli,2012
+LL_35,Water Purifier,Stiebel Eltron Fountain AP-1010,2012
+LL_36,Water Purifier,Coway CHP-240N,2012
+LL_37,Water Purifier,Coway Ray CHP-340N,2013
+LL_38,Water Purifier,Zojirushi MQ-JA11,2013
+LL_39,Water Purifier,Coway B1 CHPC-330N,2014
+LL_40,Water Purifier,Coway CHPI-380N,2014
+LL_41,Water Purifier,Toray Waterball,2015
+LL_42,Water Purifier,Tongyang Magic WPU-A200C,2015
+LL_43,Water Purifier,Xiaomi Mi Tap Water Purifier,2015
+LL_44,Water Purifier,Winix Slim,2016
+LL_45,Water Purifier,SK Magic Super Mini,2017
+LL_46,Water Purifier,Brita Style,2017
+LL_47,Water Purifier,SK Magic WPU-A1100C,2020
+LL_48,Water Purifier,Takagi mini Neo,2023
+LL_49,Water Purifier,Daito Yakuhin Kiyomaro Smart,2023
+LL_50,Water Purifier,Kyowon Wells Slim ONE,2025
+NN_01,Wi-Fi Router,Apple AirPort Base Station (Graphite),1999
+NN_02,Wi-Fi Router,Lucent ORiNOCO RG-1000 Residential Gateway,2000
+NN_03,Wi-Fi Router,Linksys BEFW11S4,2001
+NN_04,Wi-Fi Router,Microsoft MN-500 Wireless Base Station,2002
+NN_05,Wi-Fi Router,Linksys WRT54G,2002
+NN_06,Wi-Fi Router,D-Link DI-624,2003
+NN_07,Wi-Fi Router,Netgear WGR614,2003
+NN_08,Wi-Fi Router,Asus WL-500g,2003
+NN_09,Wi-Fi Router,Apple AirPort Express,2004
+NN_10,Wi-Fi Router,Belkin Wireless Pre-N Router F5D8230-4,2004
+NN_11,Wi-Fi Router,Buffalo WHR-G54S,2004
+NN_12,Wi-Fi Router,Netgear RangeMax WPN824,2005
+NN_13,Wi-Fi Router,Fon La Fonera,2006
+NN_14,Wi-Fi Router,D-Link DIR-655,2006
+NN_15,Wi-Fi Router,Apple AirPort Extreme (802.11n),2007
+NN_16,Wi-Fi Router,Belkin N1 Vision,2008
+NN_17,Wi-Fi Router,Linksys WRT160N,2008
+NN_18,Wi-Fi Router,TP-Link TL-WR941ND,2008
+NN_19,Wi-Fi Router,Buffalo WZR-HP-G300NH,2009
+NN_20,Wi-Fi Router,Asus RT-N16,2009
+NN_21,Wi-Fi Router,Netgear WNDR3700,2009
+NN_22,Wi-Fi Router,Cisco Linksys E3000,2010
+NN_23,Wi-Fi Router,Asus RT-AC66U,2012
+NN_24,Wi-Fi Router,Apple AirPort Express (2nd gen),2012
+NN_25,Wi-Fi Router,Apple AirPort Extreme (802.11ac tower),2013
+NN_26,Wi-Fi Router,Netgear Nighthawk R7000,2013
+NN_27,Wi-Fi Router,D-Link DIR-868L,2013
+NN_28,Wi-Fi Router,TP-Link Archer C7,2013
+NN_29,Wi-Fi Router,Linksys WRT1900AC,2014
+NN_30,Wi-Fi Router,Netgear Nighthawk X6 R8000,2014
+NN_31,Wi-Fi Router,Asus RT-AC87U,2014
+NN_32,Wi-Fi Router,Google OnHub (TP-Link),2015
+NN_33,Wi-Fi Router,D-Link AC3200 Ultra DIR-890L,2015
+NN_34,Wi-Fi Router,eero (1st gen),2016
+NN_35,Wi-Fi Router,Ubiquiti AmpliFi HD,2016
+NN_36,Wi-Fi Router,Netgear Orbi RBK50,2016
+NN_37,Wi-Fi Router,Linksys Velop,2017
+NN_38,Wi-Fi Router,Asus ROG Rapture GT-AC5300,2017
+NN_39,Wi-Fi Router,TP-Link Deco M5,2017
+NN_40,Wi-Fi Router,Netgear Nighthawk AX8 RAX80,2018
+NN_41,Wi-Fi Router,Google Nest Wifi,2019
+NN_42,Wi-Fi Router,Asus ZenWiFi AX XT8,2020
+NN_43,Wi-Fi Router,Linksys Hydra Pro 6E,2021
+NN_44,Wi-Fi Router,Asus ROG Rapture GT-AXE11000,2021
+NN_45,Wi-Fi Router,Google Nest Wifi Pro,2022
+NN_46,Wi-Fi Router,TP-Link Deco XE75,2022
+NN_47,Wi-Fi Router,Netgear Nighthawk RS700S,2023
+NN_48,Wi-Fi Router,eero Max 7,2023
+NN_49,Wi-Fi Router,Netgear Orbi 970,2023
+NN_50,Wi-Fi Router,TP-Link Archer GE800,2024
+OO_01,Tablet & E-reader,GRiD GRiDPad 1910,1989
+OO_02,Tablet & E-reader,Sony Data Discman DD-1,1990
+OO_03,Tablet & E-reader,IBM ThinkPad 700T,1992
+OO_04,Tablet & E-reader,Apple Newton MessagePad,1993
+OO_05,Tablet & E-reader,AT&T EO Personal Communicator 440,1993
+OO_06,Tablet & E-reader,NuvoMedia Rocket eBook,1998
+OO_07,Tablet & E-reader,SoftBook Reader,1998
+OO_08,Tablet & E-reader,Gemstar REB 1100,2000
+OO_09,Tablet & E-reader,Compaq TC1000 Tablet PC,2002
+OO_10,Tablet & E-reader,ViewSonic airpanel V150 Smart Display,2003
+OO_11,Tablet & E-reader,Motion Computing M1400,2004
+OO_12,Tablet & E-reader,OQO Model 01,2004
+OO_13,Tablet & E-reader,Sony Librie EBR-1000EP,2004
+OO_14,Tablet & E-reader,Nokia 770 Internet Tablet,2005
+OO_15,Tablet & E-reader,Samsung Q1 UMPC,2006
+OO_16,Tablet & E-reader,Sony Reader PRS-500,2006
+OO_17,Tablet & E-reader,iRex iLiad,2006
+OO_18,Tablet & E-reader,Amazon Kindle (1st gen),2007
+OO_19,Tablet & E-reader,Amazon Kindle DX,2009
+OO_20,Tablet & E-reader,Barnes & Noble Nook (1st gen),2009
+OO_21,Tablet & E-reader,Apple iPad (1st gen),2010
+OO_22,Tablet & E-reader,Samsung Galaxy Tab 7.0,2010
+OO_23,Tablet & E-reader,Amazon Kindle Keyboard,2010
+OO_24,Tablet & E-reader,BlackBerry PlayBook,2011
+OO_25,Tablet & E-reader,Sony Tablet P,2011
+OO_26,Tablet & E-reader,Sony Tablet S,2011
+OO_27,Tablet & E-reader,Microsoft Surface RT,2012
+OO_28,Tablet & E-reader,Google Nexus 7,2012
+OO_29,Tablet & E-reader,Lenovo Yoga Tablet 10,2013
+OO_30,Tablet & E-reader,Amazon Kindle Voyage,2014
+OO_31,Tablet & E-reader,Apple iPad Pro 12.9 (1st gen),2015
+OO_32,Tablet & E-reader,Google Pixel C,2015
+OO_33,Tablet & E-reader,Amazon Kindle Oasis (1st gen),2016
+OO_34,Tablet & E-reader,Lenovo Yoga Book,2016
+OO_35,Tablet & E-reader,reMarkable (1st gen),2017
+OO_36,Tablet & E-reader,Amazon Fire HD 8 Kids Edition,2017
+OO_37,Tablet & E-reader,Microsoft Surface Go,2018
+OO_38,Tablet & E-reader,Kobo Forma,2018
+OO_39,Tablet & E-reader,Apple iPad Pro 11 (1st gen),2018
+OO_40,Tablet & E-reader,Lenovo Yoga Smart Tab,2019
+OO_41,Tablet & E-reader,reMarkable 2,2020
+OO_42,Tablet & E-reader,Amazon Kindle Paperwhite (11th gen),2021
+OO_43,Tablet & E-reader,Lenovo Yoga Tab 13,2021
+OO_44,Tablet & E-reader,Microsoft Surface Pro 8,2021
+OO_45,Tablet & E-reader,Amazon Kindle Scribe,2022
+OO_46,Tablet & E-reader,Samsung Galaxy Tab S8 Ultra,2022
+OO_47,Tablet & E-reader,Google Pixel Tablet,2023
+OO_48,Tablet & E-reader,OnePlus Pad,2023
+OO_49,Tablet & E-reader,Apple iPad Pro (M4),2024
+OO_50,Tablet & E-reader,Kobo Libra Colour,2024
+PP_01,Air Purifier,Friedrich C-90A Electronic Air Cleaner,1996
+PP_02,Air Purifier,Honeywell Enviracaire 50250,1996
+PP_03,Air Purifier,Austin Air HealthMate,1995
+PP_04,Air Purifier,Sharper Image Ionic Breeze,1997
+PP_05,Air Purifier,Amway Atmosphere,2001
+PP_06,Air Purifier,Blueair 501,2001
+PP_07,Air Purifier,Oreck XL Professional Air Purifier,2002
+PP_08,Air Purifier,IQAir HealthPro Plus,2004
+PP_09,Air Purifier,Alen A350,2004
+PP_10,Air Purifier,Sharper Image Ionic Breeze GP,2005
+PP_11,Air Purifier,Whirlpool Whispure AP51030K,2006
+PP_12,Air Purifier,Blueair 603,2007
+PP_13,Air Purifier,Sharp FP-P40CX Plasmacluster,2008
+PP_14,Air Purifier,Rabbit Air BioGS,2009
+PP_15,Air Purifier,Winix PlasmaWave 5300,2009
+PP_16,Air Purifier,Rabbit Air MinusA2,2011
+PP_17,Air Purifier,Balmuda AirEngine,2011
+PP_18,Air Purifier,Alen BreatheSmart,2011
+PP_19,Air Purifier,Honeywell HPA300,2012
+PP_20,Air Purifier,Coway AP-1512HH Mighty,2012
+PP_21,Air Purifier,Germ Guardian AC4825,2012
+PP_22,Air Purifier,Airocide APS-200,2012
+PP_23,Air Purifier,Blueair Sense,2013
+PP_24,Air Purifier,Sharp KC-850U Plasmacluster,2014
+PP_25,Air Purifier,Xiaomi Mi Air Purifier,2014
+PP_26,Air Purifier,Dyson Pure Cool Link TP02,2016
+PP_27,Air Purifier,Winix 5500-2,2016
+PP_28,Air Purifier,Xiaomi Mi Air Purifier Pro,2016
+PP_29,Air Purifier,Blueair Blue Pure 211+,2017
+PP_30,Air Purifier,Molekule,2017
+PP_31,Air Purifier,Coway Airmega 400,2017
+PP_32,Air Purifier,LG PuriCare 360,2018
+PP_33,Air Purifier,Wynd Plus,2018
+PP_34,Air Purifier,Levoit Core 300,2019
+PP_35,Air Purifier,IQAir Atem,2019
+PP_36,Air Purifier,Balmuda The Pure,2019
+PP_37,Air Purifier,LG PuriCare Mini,2019
+PP_38,Air Purifier,Mila Air Purifier,2020
+PP_39,Air Purifier,IKEA Fornuftig,2020
+PP_40,Air Purifier,Bissell air320,2020
+PP_41,Air Purifier,Blueair HealthProtect 7470i,2020
+PP_42,Air Purifier,IKEA Starkvind,2021
+PP_43,Air Purifier,Samsung Bespoke Cube Air,2021
+PP_44,Air Purifier,Levoit Core 400S,2021
+PP_45,Air Purifier,Coway Airmega Icon,2021
+PP_46,Air Purifier,LG PuriCare AeroTower,2022
+PP_47,Air Purifier,Airthings Renew,2022
+PP_48,Air Purifier,Dyson Purifier Big+Quiet,2023
+PP_49,Air Purifier,Blueair Blue Signature,2023
+PP_50,Air Purifier,Shark NeverChange Air Purifier MAX,2023
+QQ_01,Vacuum Cleaner,Hoover Model O,1908
+QQ_02,Vacuum Cleaner,Hoover Model 150,1936
+QQ_03,Vacuum Cleaner,Electrolux Model 30,1937
+QQ_04,Vacuum Cleaner,Hoover Constellation,1954
+QQ_05,Vacuum Cleaner,Numatic Henry,1981
+QQ_06,Vacuum Cleaner,Eureka Mighty Mite,1983
+QQ_07,Vacuum Cleaner,Dirt Devil Broom Vac,1987
+QQ_08,Vacuum Cleaner,Dyson DC01,1993
+QQ_09,Vacuum Cleaner,Fantom Lightning,1998
+QQ_10,Vacuum Cleaner,Oreck XL21,2000
+QQ_11,Vacuum Cleaner,Dyson DC07,2001
+QQ_12,Vacuum Cleaner,Fantom Crosswinds,2001
+QQ_13,Vacuum Cleaner,Rowenta Infinium,2001
+QQ_14,Vacuum Cleaner,Kirby Ultimate G,2002
+QQ_15,Vacuum Cleaner,Sebo Airbelt K3,2002
+QQ_16,Vacuum Cleaner,Dyson DC11,2003
+QQ_17,Vacuum Cleaner,Electrolux Ergorapido,2004
+QQ_18,Vacuum Cleaner,Dyson DC15,2005
+QQ_19,Vacuum Cleaner,Sebo Felix,2005
+QQ_20,Vacuum Cleaner,Kirby Sentria,2006
+QQ_21,Vacuum Cleaner,Miele S7,2008
+QQ_22,Vacuum Cleaner,Electrolux UltraOne,2008
+QQ_23,Vacuum Cleaner,Panasonic MC-UG693,2009
+QQ_24,Vacuum Cleaner,Miele S2,2009
+QQ_25,Vacuum Cleaner,Oreck Halo,2009
+QQ_26,Vacuum Cleaner,Shark Navigator Lift-Away NV352,2010
+QQ_27,Vacuum Cleaner,Vorwerk Tiger VT265,2010
+QQ_28,Vacuum Cleaner,Eureka AirSpeed,2011
+QQ_29,Vacuum Cleaner,Panasonic JetTurn MC-UL815,2011
+QQ_30,Vacuum Cleaner,Miele S8,2012
+QQ_31,Vacuum Cleaner,Philips Performer Active,2013
+QQ_32,Vacuum Cleaner,Samsung Motion Sync VU7000,2014
+QQ_33,Vacuum Cleaner,Vax Air Cordless,2014
+QQ_34,Vacuum Cleaner,Gtech AirRam Mk2,2015
+QQ_35,Vacuum Cleaner,Sebo Airbelt E3,2015
+QQ_36,Vacuum Cleaner,Samsung PowerStick Pro,2017
+QQ_37,Vacuum Cleaner,LG CordZero Canister,2017
+QQ_38,Vacuum Cleaner,Vorwerk Kobold VB100,2018
+QQ_39,Vacuum Cleaner,Dreame V9,2018
+QQ_40,Vacuum Cleaner,Philips SpeedPro Max Aqua,2019
+QQ_41,Vacuum Cleaner,Rainbow SRX,2019
+QQ_42,Vacuum Cleaner,Miele Triflex HX1,2020
+QQ_43,Vacuum Cleaner,Samsung Bespoke Jet,2021
+QQ_44,Vacuum Cleaner,Shark Stratos Upright,2022
+QQ_45,Vacuum Cleaner,Numatic Henry Quick,2022
+QQ_46,Vacuum Cleaner,Vax ONEPWR Blade 5,2022
+QQ_47,Vacuum Cleaner,Tineco Pure One S15,2022
+QQ_48,Vacuum Cleaner,Bissell CrossWave OmniForce,2024
+QQ_49,Vacuum Cleaner,Dyson PencilVac,2025
+QQ_50,Vacuum Cleaner,Sebo Balance A1,2025
+RR_01,Hair Dryer,Braun HLD 231,1964
+RR_02,Hair Dryer,Braun HLD 4,1970
+RR_03,Hair Dryer,Conair Pro Style,1971
+RR_04,Hair Dryer,Gillette Promax Compact,1976
+RR_05,Hair Dryer,Clairol Son of a Gun,1977
+RR_06,Hair Dryer,Braun PGC 1000,1978
+RR_07,Hair Dryer,Braun BP 1000,1983
+RR_08,Hair Dryer,AEG Foen Touring 5048,1984
+RR_09,Hair Dryer,Parlux Superturbo 2000,1985
+RR_10,Hair Dryer,Hitachi Wind Kiss HD-S1283,2000
+RR_11,Hair Dryer,Hitachi HD-N1200,2001
+RR_12,Hair Dryer,Parlux 3000,2002
+RR_13,Hair Dryer,National Ionity EH5413,2003
+RR_14,Hair Dryer,Velecta Paramount TGR 3600,2003
+RR_15,Hair Dryer,T3 Featherweight,2004
+RR_16,Hair Dryer,Hitachi HD-N1260DU,2004
+RR_17,Hair Dryer,Panasonic EH5421,2005
+RR_18,Hair Dryer,Tescom ione TID900,2005
+RR_19,Hair Dryer,Solis Skyline 407,2006
+RR_20,Hair Dryer,amadana YD-126,2007
+RR_21,Hair Dryer,Mods Hair MHD-1211,2006
+RR_22,Hair Dryer,Hitachi HD-N7700,2007
+RR_23,Hair Dryer,Panasonic EH-NA90,2008
+RR_24,Hair Dryer,Nobby NB3000,2008
+RR_25,Hair Dryer,Sharp Plasmacluster IF-PB1,2011
+RR_26,Hair Dryer,Solis Swiss Perfection,2011
+RR_27,Hair Dryer,PlusMinusZero Hairdryer XCD-V010,2011
+RR_28,Hair Dryer,Rowenta Silence AC Sensor,2011
+RR_29,Hair Dryer,ghd Air,2012
+RR_30,Hair Dryer,Drybar Buttercup,2013
+RR_31,Hair Dryer,Harry Josh Pro Dryer 2000,2013
+RR_32,Hair Dryer,Koizumi Monster Double Fan Dryer,2013
+RR_33,Hair Dryer,ghd Aura,2014
+RR_34,Hair Dryer,CHI Touch 2,2015
+RR_35,Hair Dryer,Dyson Supersonic HD01,2016
+RR_36,Hair Dryer,Parlux Advance,2016
+RR_37,Hair Dryer,Cloud Nine Airshot,2016
+RR_38,Hair Dryer,Sharp Plasmacluster Drape Flow IB-WX1,2019
+RR_39,Hair Dryer,ReFa Beautech Dryer,2019
+RR_40,Hair Dryer,SALONIA Speedy Ion Dryer,2019
+RR_41,Hair Dryer,Zhibai Three Layer Hydrating Dryer,2019
+RR_42,Hair Dryer,Laifen LF01,2019
+RR_43,Hair Dryer,ghd Helios,2020
+RR_44,Hair Dryer,Shark HyperAIR,2021
+RR_45,Hair Dryer,Parlux Digitalyon,2022
+RR_46,Hair Dryer,Panasonic EH-NA0J,2022
+RR_47,Hair Dryer,Zuvi Halo,2022
+RR_48,Hair Dryer,Dyson Supersonic r,2024
+RR_49,Hair Dryer,Loreal Professionnel AirLight Pro,2024
+RR_50,Hair Dryer,Dreame Pocket,2024
+SS_01,Electric Fan,AEG GB1,1908
+SS_02,Electric Fan,Emerson Silver Swan,1934
+SS_03,Electric Fan,AC Gilbert Airflow,1937
+SS_04,Electric Fan,GE Vortalex,1938
+SS_05,Electric Fan,Zerowatt VE505,1953
+SS_06,Electric Fan,Vortice Atomium,1945
+SS_07,Electric Fan,Braun HL 1,1961
+SS_08,Electric Fan,Braun HL 70,1971
+SS_09,Electric Fan,Vortice Ariante,1973
+SS_10,Electric Fan,Sanyo EF-01000,1980
+SS_11,Electric Fan,Sanyo EF-30R,1994
+SS_12,Electric Fan,Muji Desk Fan,2001
+SS_13,Electric Fan,Vortice Gordon,2003
+SS_14,Electric Fan,Stadler Form Otto,2005
+SS_15,Electric Fan,Stadler Form Charly,2006
+SS_16,Electric Fan,Plusminuszero Fan XQS-S010,2008
+SS_17,Electric Fan,Twinbird IEZOK KJ-EK01W,2008
+SS_18,Electric Fan,Stadler Form Q,2009
+SS_19,Electric Fan,Dyson AM01,2009
+SS_20,Electric Fan,Honeywell HFT-2114,2009
+SS_21,Electric Fan,Electrolux EFN930,2009
+SS_22,Electric Fan,Dyson AM02,2010
+SS_23,Electric Fan,Dyson AM03,2010
+SS_24,Electric Fan,Balmuda GreenFan,2010
+SS_25,Electric Fan,Balmuda GreenFan Cirq,2011
+SS_26,Electric Fan,Plusminuszero Living Fan,2011
+SS_27,Electric Fan,Sharp PF-ETC1,2012
+SS_28,Electric Fan,Muji USB Desk Fan,2013
+SS_29,Electric Fan,Vornado VFAN,2014
+SS_30,Electric Fan,Plusminuszero DC Fan Y620,2014
+SS_31,Electric Fan,Toshiba F-DPS20 Sient Mu,2014
+SS_32,Electric Fan,Mitsubishi SEASONS R30J-DS,2015
+SS_33,Electric Fan,Panasonic Soufuuki Q,2015
+SS_34,Electric Fan,Doshisha Kamomefan F Series,2016
+SS_35,Electric Fan,Muji DC Fan,2016
+SS_36,Electric Fan,Twinbird Coanda Air EF-E981,2017
+SS_37,Electric Fan,Sharp Cordless 3D Fan PJ-G2DBG,2017
+SS_38,Electric Fan,inDare Small Horn Desktop Fan,2017
+SS_39,Electric Fan,Dyson Pure Cool Me,2018
+SS_40,Electric Fan,Stadler Form Tim,2019
+SS_41,Electric Fan,Lumena N9-FAN STAND2,2019
+SS_42,Electric Fan,Balmuda GreenFan C2,2019
+SS_43,Electric Fan,ECLEAR flow flow flow Clip Fan,2019
+SS_44,Electric Fan,Stadler Form Peter,2020
+SS_45,Electric Fan,Dreo Pilot Max,2022
+SS_46,Electric Fan,Acerpure Cozy AF533,2023
+SS_47,Electric Fan,Xiaomi Mijia DC Inverter Floor Fan Pro,2024
+SS_48,Electric Fan,Balmuda GreenFan Studio,2024
+SS_49,Electric Fan,Shark FlexBreeze,2024
+SS_50,Electric Fan,Shark TurboBlade,2025
+TT_01,RC Car,Tamiya Rough Rider,1979
+TT_02,RC Car,Kyosho Scorpion,1982
+TT_03,RC Car,Team Associated RC10,1984
+TT_04,RC Car,Kyosho Optima,1985
+TT_05,RC Car,Tamiya Lunch Box,1987
+TT_06,RC Car,Tamiya Clod Buster,1987
+TT_07,RC Car,Tyco Rebound,1994
+TT_08,RC Car,Traxxas Nitro 4-Tec,1998
+TT_09,RC Car,Kyosho Mini-Z Racer,1999
+TT_10,RC Car,Tamiya TXT-1,2001
+TT_11,RC Car,HPI Savage 21,2002
+TT_12,RC Car,Kyosho Inferno MP7.5,2002
+TT_13,RC Car,HPI Micro RS4,2002
+TT_14,RC Car,Tamiya F201,2002
+TT_15,RC Car,Traxxas Revo,2004
+TT_16,RC Car,Team Associated RC18T,2004
+TT_17,RC Car,Losi Mini-T,2004
+TT_18,RC Car,Kyosho Lazer ZX-5,2005
+TT_19,RC Car,HPI Baja 5B,2006
+TT_20,RC Car,Axial AX10 Scorpion,2007
+TT_21,RC Car,Traxxas Slash,2008
+TT_22,RC Car,Tamiya Mercedes-Benz Unimog 406,2008
+TT_23,RC Car,Axial SCX10 Honcho,2008
+TT_24,RC Car,Team Associated SC10,2009
+TT_25,RC Car,Traxxas Summit,2009
+TT_26,RC Car,HPI Blitz,2010
+TT_27,RC Car,Losi 5IVE-T,2011
+TT_28,RC Car,Axial Wraith,2011
+TT_29,RC Car,Traxxas Rally,2012
+TT_30,RC Car,Vaterra Twin Hammers,2013
+TT_31,RC Car,Traxxas XO-1,2013
+TT_32,RC Car,Anki Drive,2013
+TT_33,RC Car,Arrma Typhon,2014
+TT_34,RC Car,Traxxas X-Maxx,2015
+TT_35,RC Car,HPI Jumpshot MT,2015
+TT_36,RC Car,Tamiya Konghead 6x6,2017
+TT_37,RC Car,Traxxas TRX-4 Land Rover Defender,2017
+TT_38,RC Car,Losi Super Baja Rey,2017
+TT_39,RC Car,Sphero Ultimate Lightning McQueen,2017
+TT_40,RC Car,Arrma Infraction,2019
+TT_41,RC Car,Axial Capra,2019
+TT_42,RC Car,Arrma Felony,2020
+TT_43,RC Car,Losi Lasernut U4,2020
+TT_44,RC Car,Kyosho Mini-Z 4x4 Suzuki Jimny Sierra,2020
+TT_45,RC Car,Axial RBX10 Ryft,2021
+TT_46,RC Car,Axial SCX6 Jeep JLU Wrangler,2021
+TT_47,RC Car,Team Associated Rival MT8,2021
+TT_48,RC Car,Tamiya BBX,2023
+TT_49,RC Car,Losi Polaris RZR Rey,2023
+TT_50,RC Car,Arrma Granite Grom,2023
+UU_01,Iron,National Super Iron,1927
+UU_02,Iron,Waverly Petipoint W410,1941
+UU_03,Iron,Saunders Silver Streak,1946
+UU_04,Iron,National NI-17,1962
+UU_05,Iron,Calor Vapo Matic,1963
+UU_06,Iron,Polti Vaporella,1978
+UU_07,Iron,National NI-S2000L,1988
+UU_08,Iron,National NI-CL10,1998
+UU_09,Iron,Laurastar Steamax,1999
+UU_10,Iron,Toshiba TA-FX10,1999
+UU_11,Iron,Sanyo A-LM1,2000
+UU_12,Iron,Hitachi IS-K83R,2003
+UU_13,Iron,Hitachi IS-L180P,2000
+UU_14,Iron,National NQ-SP10,2001
+UU_15,Iron,Hitachi CSI-11,2001
+UU_16,Iron,National NI-CLS1,2003
+UU_17,Iron,Hitachi CSI-33,2004
+UU_18,Iron,Toshiba TA-FVX2,2004
+UU_19,Iron,Hitachi CSI-51,2004
+UU_20,Iron,National NI-CL303,2004
+UU_21,Iron,Hitachi CSI-57,2005
+UU_22,Iron,Oliso Smart Iron,2006
+UU_23,Iron,Toshiba TA-GX100,2007
+UU_24,Iron,Sanyo A-SZ10,2007
+UU_25,Iron,Hitachi CSI-75,2007
+UU_26,Iron,Toshiba TA-H3,2008
+UU_27,Iron,Twinbird SA-D565,2008
+UU_28,Iron,National NI-CL406,2008
+UU_29,Iron,Hitachi CSI-AE55,2008
+UU_30,Iron,Toshiba TA-FVX102,2009
+UU_31,Iron,Toshiba TA-FVX83,2009
+UU_32,Iron,Panasonic NI-WL600,2010
+UU_33,Iron,DeLonghi 6299-2N,2010
+UU_34,Iron,Toshiba TA-FVX900,2011
+UU_35,Iron,Laurastar Lift,2013
+UU_36,Iron,Toshiba TA-EV5,2014
+UU_37,Iron,Tefal Ultimate Steam Power FV9604,2014
+UU_38,Iron,Tefal Freemove Power 9985,2014
+UU_39,Iron,CCP GC-J15,2014
+UU_40,Iron,Koizumi T-iron KAS-3010,2016
+UU_41,Iron,Yazawa TVR54WH,2017
+UU_42,Iron,Tefal Smart Protect FV4970,2017
+UU_43,Iron,Ishizaki SI-320CL,2018
+UU_44,Iron,Aitec Quolice AQS-1048,2019
+UU_45,Iron,Tefal Turbo Pro,2019
+UU_46,Iron,Toshiba TA-EV6,2020
+UU_47,Iron,Tefal Freemove Mini 6110,2021
+UU_48,Iron,Qurra Poketsumuri 3R-HMA02,2021
+UU_49,Iron,Tefal Steamglide Green FV2889,2022
+UU_50,Iron,Panasonic NI-QL300,2024
+VV_01,Shaver,Remington Model E Close Shaver,1937
+VV_02,Shaver,Philips Philishave 7730,1939
+VV_03,Shaver,Philips Philishave 7735,1948
+VV_04,Shaver,Braun S 50,1950
+VV_05,Shaver,Remington Lektronic,1960
+VV_06,Shaver,Braun sixtant SM 31,1962
+VV_07,Shaver,Izumi IZD-C289 Clean Cut,1980
+VV_08,Shaver,Hitachi RM-X15,1994
+VV_09,Shaver,National Linear Smoother ES881,1995
+VV_10,Shaver,Seiko ES1930,1999
+VV_11,Shaver,National Spinnet Lithium ES6801,2000
+VV_12,Shaver,Sanyo SV-TX1,2000
+VV_13,Shaver,Seiko Vidan NF NX2020,2001
+VV_14,Shaver,Hitachi RM-W200,2000
+VV_15,Shaver,Hitachi BM-546,2001
+VV_16,Shaver,Seiko ES1970,2000
+VV_17,Shaver,Sanyo SV-SX2,2002
+VV_18,Shaver,Braun Syncro System 7680,2001
+VV_19,Shaver,Philips Sensotec HQ8894,2002
+VV_20,Shaver,Sanyo SV-DX2,2002
+VV_21,Shaver,Seiko ES1250,2002
+VV_22,Shaver,National Lamdash ES8093,2002
+VV_23,Shaver,Philips HQ46,2003
+VV_24,Shaver,Hitachi RM-WXT1,2005
+VV_25,Shaver,Seiko Vidan NX2060,2005
+VV_26,Shaver,Philips SmartTouch-XL HQ9190,2005
+VV_27,Shaver,Braun Series 7,2006
+VV_28,Shaver,Sanyo T-SOLID NEO SV-NS1,2006
+VV_29,Shaver,National ES2291,2007
+VV_30,Shaver,National Lamdash ES8259,2007
+VV_31,Shaver,Philips Arcitec RQ1090,2007
+VV_32,Shaver,Sanyo T-SOLID GEAR SV-GS1,2008
+VV_33,Shaver,National Super Razor ES3832,2008
+VV_34,Shaver,Hitachi Casanova RM-GX1,2008
+VV_35,Shaver,Panasonic Lamdash ES-LA90,2008
+VV_36,Shaver,Panasonic ES-SA60,2008
+VV_37,Shaver,Philips SensoTouch 3D RQ1250,2010
+VV_38,Shaver,Hitachi S-Blade RM-F413,2011
+VV_39,Shaver,Panasonic Lamdash ES-SV61,2011
+VV_40,Shaver,Hitachi RM-LTX3D,2012
+VV_41,Shaver,Braun CoolTec,2013
+VV_42,Shaver,Panasonic Lamdash ES-LV9A,2015
+VV_43,Shaver,Izumi IZF-V85,2015
+VV_44,Shaver,Braun Series 9,2015
+VV_45,Shaver,Xiaomi Mijia Electric Shaver,2017
+VV_46,Shaver,Yoose Shaver,2019
+VV_47,Shaver,Xiaomi Mijia Electric Shaver Pro,2020
+VV_48,Shaver,Smasmall S1,2021
+VV_49,Shaver,Panasonic Lamdash Palm In ES-PV6A,2023
+VV_50,Shaver,Laifen T1 Pro,2025
+WW_01,Desk Lamp,Edouard-Wilfrid Buquet Desk Lamp,1924
+WW_02,Desk Lamp,Anglepoise 1227,1935
+WW_03,Desk Lamp,Luxo L-1,1937
+WW_04,Desk Lamp,Jielde Standard,1950
+WW_05,Desk Lamp,Louis Poulsen AJ Table,1957
+WW_06,Desk Lamp,Artemide Tizio,1972
+WW_07,Desk Lamp,Flos Gibigiana,1980
+WW_08,Desk Lamp,Luceplan Berenice,1985
+WW_09,Desk Lamp,Artemide Tolomeo,1986
+WW_10,Desk Lamp,IKEA Tertial,1998
+WW_11,Desk Lamp,Tobias Grau Soon,2000
+WW_12,Desk Lamp,Ingo Maurer EL.E.Dee,2001
+WW_13,Desk Lamp,Alfacto ALLED 001 LIGA-A,2004
+WW_14,Desk Lamp,Koncept Z-Bar,2004
+WW_15,Desk Lamp,Anglepoise Type 75,2004
+WW_16,Desk Lamp,Nishio Pro-Task Lamp 700,2003
+WW_17,Desk Lamp,Artemide Talak,2005
+WW_18,Desk Lamp,Balmuda Highwire,2005
+WW_19,Desk Lamp,Lucesco Halley,2005
+WW_20,Desk Lamp,Herman Miller Leaf,2006
+WW_21,Desk Lamp,Slimac EX-920,2008
+WW_22,Desk Lamp,Flos Tab,2007
+WW_23,Desk Lamp,iGuzzini PizzaKobra,2007
+WW_24,Desk Lamp,Alfacto ALLED 004,2007
+WW_25,Desk Lamp,Balmuda Airline,2008
+WW_26,Desk Lamp,Luceplan Mix,2008
+WW_27,Desk Lamp,Flos Kelvin LED,2009
+WW_28,Desk Lamp,Martinelli Luce Elica,2009
+WW_29,Desk Lamp,Chimei Swan 10B2,2010
+WW_30,Desk Lamp,BenQ BE Light,2011
+WW_31,Desk Lamp,BenQ Seagull LED Table Light,2011
+WW_32,Desk Lamp,Muji Plane Radiation LED Compact Desk Light,2012
+WW_33,Desk Lamp,Elecom EXTESSO LEC-AA01,2013
+WW_34,Desk Lamp,Koncept Gravy,2013
+WW_35,Desk Lamp,Fujisash alair Type II,2013
+WW_36,Desk Lamp,BenQ Hatha Light,2013
+WW_37,Desk Lamp,BenQ Compasso Light,2013
+WW_38,Desk Lamp,Twinbird Airled LE-H841,2014
+WW_39,Desk Lamp,Koncept Lady7,2014
+WW_40,Desk Lamp,Xiaomi Mijia LED Desk Lamp,2016
+WW_41,Desk Lamp,Muji Arm Light,2016
+WW_42,Desk Lamp,BenQ WiT MindDuo,2017
+WW_43,Desk Lamp,Dyson Lightcycle,2018
+WW_44,Desk Lamp,Balmuda The Light,2018
+WW_45,Desk Lamp,Anglepoise Type 80,2019
+WW_46,Desk Lamp,OPPO Blicca Smart Task Lamp,2020
+WW_47,Desk Lamp,Naver Clova Lamp,2020
+WW_48,Desk Lamp,Xiaomi Mijia Multifunction Rechargeable Lamp,2023
+WW_49,Desk Lamp,Lumena Desk On,2023
+WW_50,Desk Lamp,Xiaomi LED Desk Lamp 2,2024
+XX_01,Coffee Machine,Wigomat Coffee Maker,1954
+XX_02,Coffee Machine,La Pavoni Europiccola,1961
+XX_03,Coffee Machine,Braun KF 20,1972
+XX_04,Coffee Machine,Nespresso C100,1986
+XX_05,Coffee Machine,Gaggia Classic,1991
+XX_06,Coffee Machine,Jura Impressa 500,1994
+XX_07,Coffee Machine,Rancilio Silvia,1997
+XX_08,Coffee Machine,Alessi Coban,1998
+XX_09,Coffee Machine,Nespresso Concept,2001
+XX_10,Coffee Machine,Philips Senseo HD7810,2001
+XX_11,Coffee Machine,Jura Impressa F90,2001
+XX_12,Coffee Machine,Saeco Incanto,2001
+XX_13,Coffee Machine,National NC-F33,2002
+XX_14,Coffee Machine,Hamilton Beach BrewStation,2003
+XX_15,Coffee Machine,Tiger ACK-B050,2004
+XX_16,Coffee Machine,Zojirushi EC-DA50,2004
+XX_17,Coffee Machine,Jura Impressa Z5,2004
+XX_18,Coffee Machine,Keurig B100,2004
+XX_19,Coffee Machine,Nespresso Essenza,2004
+XX_20,Coffee Machine,DeLonghi CM900J,2005
+XX_21,Coffee Machine,Nespresso Le Cube,2006
+XX_22,Coffee Machine,Nescafe Dolce Gusto KP2000,2006
+XX_23,Coffee Machine,Jura Impressa J5,2006
+XX_24,Coffee Machine,plusminuszero Coffee and Tea Maker,2007
+XX_25,Coffee Machine,Bruno Passo PD-1,2007
+XX_26,Coffee Machine,Philips Senseo Latte Select,2008
+XX_27,Coffee Machine,Zojirushi EC-AJ60,2008
+XX_28,Coffee Machine,Nespresso CitiZ,2009
+XX_29,Coffee Machine,Nescafe Dolce Gusto Circolo,2009
+XX_30,Coffee Machine,Philips Senseo Quadrante,2009
+XX_31,Coffee Machine,Francis Francis X7,2009
+XX_32,Coffee Machine,Saeco Syntia,2009
+XX_33,Coffee Machine,Saeco Xelsis,2009
+XX_34,Coffee Machine,Nescafe Dolce Gusto Piccolo,2010
+XX_35,Coffee Machine,Lavazza A Modo Mio Piccina,2010
+XX_36,Coffee Machine,Zojirushi EC-KS50,2011
+XX_37,Coffee Machine,Keurig Vue,2012
+XX_38,Coffee Machine,Keurig Rivo,2012
+XX_39,Coffee Machine,Saeco GranBaristo Avanti,2013
+XX_40,Coffee Machine,Panasonic NC-ZA1,2013
+XX_41,Coffee Machine,Keurig 2.0,2014
+XX_42,Coffee Machine,UCC Drip Pod,2015
+XX_43,Coffee Machine,Lavazza A Modo Mio Fantasia,2015
+XX_44,Coffee Machine,Hario V60 Auto Pour Over Smart7,2016
+XX_45,Coffee Machine,Muji Bean to Cup Coffee Maker,2017
+XX_46,Coffee Machine,Twinbird CM-D457,2018
+XX_47,Coffee Machine,Balmuda The Brew,2021
+XX_48,Coffee Machine,UCC Drip Pod Youbi,2023
+XX_49,Coffee Machine,Zojirushi EC-MA60,2023
+XX_50,Coffee Machine,Panasonic NC-A58,2025
+YY_01,Humidifier,National FE-04KTJ,1992
+YY_02,Humidifier,National FE-03KTK,1993
+YY_03,Humidifier,Sharp HV-41D,1994
+YY_04,Humidifier,Mitsubishi Heavy Beaver SHE4009R,1994
+YY_05,Humidifier,Stadler Form Fred,1999
+YY_06,Humidifier,National FE-05KLU,2000
+YY_07,Humidifier,Sharp HV-M50CX,2001
+YY_08,Humidifier,Toshiba KA-A3,2001
+YY_09,Humidifier,National FE-07KLV,2001
+YY_10,Humidifier,Mitsubishi Heavy Beaver SHE504DR,2001
+YY_11,Humidifier,Toshiba KA-C5X,2003
+YY_12,Humidifier,Toshiba KA-D35S,2004
+YY_13,Humidifier,National FE-03KLZ,2004
+YY_14,Humidifier,plusminuszero XQK-P020,2005
+YY_15,Humidifier,Tiger ASU-A300,2006
+YY_16,Humidifier,Toshiba KA-F60DX,2006
+YY_17,Humidifier,Iwatani IMT-37SW,2006
+YY_18,Humidifier,Sanyo CFK-VW300A,2007
+YY_19,Humidifier,Twinbird SK-D977W,2007
+YY_20,Humidifier,CCP KZ-500AS,2007
+YY_21,Humidifier,Zojirushi EE-PA25,2007
+YY_22,Humidifier,Mitsubishi Electric SV-DK807,2007
+YY_23,Humidifier,Electrolux EHF705,2007
+YY_24,Humidifier,Mitsubishi Heavy SHE120DD,2007
+YY_25,Humidifier,Sharp HV-U70CX,2007
+YY_26,Humidifier,Muji STH-MJ400,2008
+YY_27,Humidifier,Sharp HV-800,2008
+YY_28,Humidifier,Stadler Form Oskar,2008
+YY_29,Humidifier,IDEA Chimney Hybrid S,2009
+YY_30,Humidifier,Toyotomi THK-F400,2009
+YY_31,Humidifier,Sanyo CFK-VWX05C,2009
+YY_32,Humidifier,plusminuszero XQK-T110,2009
+YY_33,Humidifier,Tiger ASZ-S350,2009
+YY_34,Humidifier,Twinbird SK-4975W,2009
+YY_35,Humidifier,Stadler Form Anton,2010
+YY_36,Humidifier,Muji Compact Ultrasonic Humidifier,2012
+YY_37,Humidifier,Toshiba KA-P50X,2012
+YY_38,Humidifier,Balmuda Rain,2013
+YY_39,Humidifier,Muji Ultrasonic Humidifier,2013
+YY_40,Humidifier,Stadler Form Robert,2013
+YY_41,Humidifier,Mitsubishi Electric SH Personal Humidifier,2014
+YY_42,Humidifier,Mitsubishi Heavy roomist SHE35MD,2015
+YY_43,Humidifier,Stadler Form Eva,2016
+YY_44,Humidifier,Smartmi Evaporative Humidifier,2018
+YY_45,Humidifier,Zojirushi EE-DA50,2019
+YY_46,Humidifier,Dainichi HD-LX,2019
+YY_47,Humidifier,Coway NOBLE Humidifier,2021
+YY_48,Humidifier,LUMENA MIST TOWER,2022
+YY_49,Humidifier,Rhythm MIST 300,2022
+YY_50,Humidifier,SANKA SSH-4100UV,2023
+ZZ_01,Blender,Waring Blendor,1937
+ZZ_02,Blender,Turmix Standmixer,1943
+ZZ_03,Blender,Walita Neutron,1950
+ZZ_04,Blender,Oster Osterizer,1946
+ZZ_05,Blender,Arno Liquidificador,1947
+ZZ_06,Blender,Braun Multimix,1950
+ZZ_07,Blender,Toshiba MX-1,1953
+ZZ_08,Blender,Bamix Mono,1954
+ZZ_09,Blender,Sanyo SM-30,1959
+ZZ_10,Blender,Hitachi Super Mixer,1971
+ZZ_11,Blender,Braun MX 32 Multimix,1962
+ZZ_12,Blender,Vita-Mix 3600,1970
+ZZ_13,Blender,Vita-Mix 5000,1992
+ZZ_14,Blender,Blendtec Total Blender,1996
+ZZ_15,Blender,National MJ-W100,1999
+ZZ_16,Blender,Toshiba JC-AL1,2002
+ZZ_17,Blender,Magic Bullet MB1001,2003
+ZZ_18,Blender,DeLonghi BL745J,2005
+ZZ_19,Blender,National BH-945,2005
+ZZ_20,Blender,National MJ-M30,2006
+ZZ_21,Blender,Iwatani Millser Duo Plus IFM-710,2007
+ZZ_22,Blender,Zojirushi BM-HS08,2008
+ZZ_23,Blender,Iwatani Millser IFM-720G,2008
+ZZ_24,Blender,CCP BH-J58,2007
+ZZ_25,Blender,Zojirushi BM-JT05,2008
+ZZ_26,Blender,Vitantonio VBL-2,2008
+ZZ_27,Blender,Twinbird KC-D824,2008
+ZZ_28,Blender,Panasonic MX-X108,2009
+ZZ_29,Blender,Zojirushi BM-KA04,2009
+ZZ_30,Blender,Tescom TM817,2009
+ZZ_31,Blender,Sanyo SM-DM50,2009
+ZZ_32,Blender,Tiger SKR-J250,2009
+ZZ_33,Blender,Panasonic MJ-M31,2009
+ZZ_34,Blender,Hario Blender,2011
+ZZ_35,Blender,Twinbird Asa no Mix,2011
+ZZ_36,Blender,Vitamix 7500,2012
+ZZ_37,Blender,Vitantonio VBL-30,2013
+ZZ_38,Blender,Tescom TMV1000,2013
+ZZ_39,Blender,Vitamix S30,2014
+ZZ_40,Blender,KitchenAid Torrent KSB5010,2014
+ZZ_41,Blender,Muji Juicer Mixer with Mill,2014
+ZZ_42,Blender,Dunnetts Professional Blender,2015
+ZZ_43,Blender,Panasonic MX-ZX1800,2015
+ZZ_44,Blender,Vitamix Ascent A3500,2016
+ZZ_45,Blender,Bianco di puro Vase Blender,2017
+ZZ_46,Blender,Xiaomi Mi High-speed Smart Blender,2019
+ZZ_47,Blender,Zojirushi BM-SS10,2020
+ZZ_48,Blender,Beast Blender,2021
+ZZ_49,Blender,Tiger SLB,2024
+ZZ_50,Blender,Philips Blender 5000 Series,2024

@@ -1,0 +1,23 @@
+attribute,group,definition,opposite_attribute
+friendly,warmth,Feels approachable and welcoming; you would be glad to have it around and to pick it up.,serious
+serious,warmth,"Feels earnest and professional, all business: a tool for work rather than for enjoyment.",friendly
+playful,playfulness,Feels fun and light-hearted; it does not take itself seriously and may feel toy-like.,
+cute,playfulness,Feels endearing and sweet; it invites affection or a wish to protect it.,
+aggressive,potency,"Feels hostile or confrontational, as if ready to attack.",friendly
+powerful,potency,"Feels strong and dominant; it seems capable of heavy, high performance.",
+premium,quality,Looks expensive and upmarket.,cheap-looking
+cheap-looking,quality,Looks inexpensive or low quality.,premium
+elegant,quality,"Feels graceful, refined and tasteful.",
+precise,quality,"Feels exact and carefully engineered, like a precision instrument.",
+calm,activity,Feels quiet and restful; it does not demand attention.,lively
+lively,activity,"Feels energetic and dynamic, full of movement.",calm
+showy,activity,Wants to be noticed: flashy and attention-seeking.,
+futuristic,era,Feels as if it comes from the future or from science fiction.,dated
+trendy,era,Feels in step with current fashion; it could be on sale today.,dated
+dated,era,Feels out of date without meaning to; it belongs to an earlier era.,trendy
+nostalgic,era,Deliberately or charmingly evokes the past (retro).,futuristic
+timeless,era,Could belong to almost any decade; it does not age.,dated
+unconventional,novelty,Clearly unlike what this kind of product usually looks like; surprising or idiosyncratic.,
+typical,novelty,Looks the way this kind of product usually looks; familiar and expected for its type.,unconventional
+utilitarian,identity,"Feels purely functional, like equipment, with no attempt to appeal.",
+gamer,identity,"Carries the gamer aesthetic: it feels made for gaming culture, whatever the product is.",
